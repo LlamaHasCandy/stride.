@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sunset",
+    "name": "Stride Sunset",
+    "colors": {
+      "background": "#211a30",
+      "surface": "#2b2039",
+      "chrome": "#302440",
+      "sidebar": "#261d36",
+      "text": "#fff1e6",
+      "muted": "#c9b7d1",
+      "border": "#55425c",
+      "hover": "#40304e"
+    }
+  },
+  {
+    "id": "sakura",
+    "name": "Stride Sakura",
+    "colors": {
+      "background": "#fff5fa",
+      "surface": "#ffffff",
+      "chrome": "#f9e6f0",
+      "sidebar": "#f5eaf3",
+      "text": "#342137",
+      "muted": "#685464",
+      "border": "#d5bcca",
+      "hover": "#eee0eb"
+    }
+  },
+  {
+    "id": "forest",
+    "name": "Stride Forest",
+    "colors": {
+      "background": "#101d1a",
+      "surface": "#192923",
+      "chrome": "#1d3029",
+      "sidebar": "#14241f",
+      "text": "#eff9eb",
+      "muted": "#b4c9ba",
+      "border": "#395247",
+      "hover": "#294137"
+    }
+  },
+  {
+    "id": "nebula",
+    "name": "Stride Nebula",
+    "colors": {
+      "background": "#171629",
+      "surface": "#23213a",
+      "chrome": "#292543",
+      "sidebar": "#1d1b32",
+      "text": "#f5f0ff",
+      "muted": "#bdb8d7",
+      "border": "#4b4269",
+      "hover": "#36304f"
+    }
+  },
+  {
+    "id": "matcha",
+    "name": "Stride Matcha",
+    "colors": {
+      "background": "#f3f2e5",
+      "surface": "#fffef5",
+      "chrome": "#e8ebd7",
+      "sidebar": "#e9eddf",
+      "text": "#273329",
+      "muted": "#53624f",
+      "border": "#c4ccb5",
+      "hover": "#dbe1cf"
+    }
+  },
+  {
+    "id": "crimson",
+    "name": "Stride Crimson",
+    "colors": {
+      "background": "#170e14",
+      "surface": "#26151c",
+      "chrome": "#301923",
+      "sidebar": "#201219",
+      "text": "#fff1f1",
+      "muted": "#d1b1ba",
+      "border": "#56313d",
+      "hover": "#42232e"
+    }
+  },
+  {
+    "id": "glacier",
+    "name": "Stride Glacier",
+    "colors": {
+      "background": "#eef8fc",
+      "surface": "#ffffff",
+      "chrome": "#dceef5",
+      "sidebar": "#e4f3f9",
+      "text": "#183447",
+      "muted": "#4c6473",
+      "border": "#bdd4e1",
+      "hover": "#d5e9f0"
+    }
+  },
+  {
+    "id": "autumn",
+    "name": "Stride Autumn",
+    "colors": {
+      "background": "#211a16",
+      "surface": "#30231c",
+      "chrome": "#36271e",
+      "sidebar": "#291e18",
+      "text": "#fff0dc",
+      "muted": "#dbc3a9",
+      "border": "#5e4636",
+      "hover": "#473328"
+    }
+  }
+]
