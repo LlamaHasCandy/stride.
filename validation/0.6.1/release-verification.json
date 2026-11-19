@@ -1,0 +1,24 @@
+﻿[
+    {
+        "Architecture":  "x64",
+        "Version":  "0.6.1",
+        "PEMachine":  "0x8664",
+        "SourceFilesVerified":  72,
+        "EmbeddedIconFramesVerified":  true,
+        "ExecutableSHA256":  "83FDDCDD1497859B02394537C58D646171A9B49D8D4FE95455FEAD23D2A7516E",
+        "ArchiveSHA256":  "9F90A097935C4302ABEE76BB402B75309F6D9DE96BE6921CF92D2DCDB2A9A4E1",
+        "ArchiveFilesVerified":  14,
+        "Bytes":  4860416
+    },
+    {
+        "Architecture":  "arm64",
+        "Version":  "0.6.1",
+        "PEMachine":  "0xAA64",
+        "SourceFilesVerified":  72,
+        "EmbeddedIconFramesVerified":  true,
+        "ExecutableSHA256":  "9E6C67048EF74CE677A0D4A67E90D7D91BC86CFCC01DA04A9F4F5D6C486807CB",
+        "ArchiveSHA256":  "4943CD00005DCE022EA60A8B1D443A5094A1B3FEA85E8627260235EA82145F6F",
+        "ArchiveFilesVerified":  13,
+        "Bytes":  4440576
+    }
+]

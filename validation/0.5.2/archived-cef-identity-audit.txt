@@ -1,0 +1,8 @@
+﻿..\browser in rust\src\ui.rs:38:pub struct AirFlightApp {
+..\browser in rust\src\ui.rs:48:impl AirFlightApp {
+..\browser in rust\src\ui.rs:142:impl eframe::App for AirFlightApp {
+..\browser in rust\src\ui.rs:289:impl Drop for AirFlightApp {
+..\browser in rust\src\browser\tab.rs:52:        let url = if value == NEW_TAB_URL || value=="airflight://newtab" {
+..\browser in rust\src\main.rs:26:        Box::new(|cc| Ok(Box::new(ui::AirFlightApp::new(cc)))),
+..\browser in rust\src\cef_runtime\mod.rs:37:    let base = std::env::var_os("LOCALAPPDATA")
+..\browser in rust\src\cef_runtime\mod.rs:39:        .ok_or("Windows did not provide LOCALAPPDATA; no browser storage was created.")?;

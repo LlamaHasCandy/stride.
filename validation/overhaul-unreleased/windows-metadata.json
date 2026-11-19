@@ -1,0 +1,14 @@
+[
+    {
+        "path":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\x86_64-pc-windows-msvc\\release\\stride-browser.exe",
+        "product":  "Stride",
+        "version":  "0.6.1",
+        "fileVersion":  "0.6.1"
+    },
+    {
+        "path":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\aarch64-pc-windows-msvc\\release\\stride-browser.exe",
+        "product":  "Stride",
+        "version":  "0.6.1",
+        "fileVersion":  "0.6.1"
+    }
+]

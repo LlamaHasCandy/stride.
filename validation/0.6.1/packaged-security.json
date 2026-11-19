@@ -1,0 +1,1 @@
+{"authenticationPromptTested":false,"checks":[],"error":"Windows could not protect a vault key. No plaintext fallback is permitted.","helloAvailability":1,"helloAvailabilityError":null,"passed":false,"scope":"Synthetic DPAPI-backed vault CRUD and backup/recovery; no personal passwords; no authentication prompt"}

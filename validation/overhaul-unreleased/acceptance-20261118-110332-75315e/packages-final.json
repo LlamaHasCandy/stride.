@@ -1,0 +1,28 @@
+[
+  {
+    "architecture": "x64",
+    "version": "0.6.1",
+    "machine": "0x8664",
+    "executable": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-order\\x64\\Stride.exe",
+    "sha256": "92891ad86ad67dac6864804f05b2ed00a9aa3e3df4b07c6a6d1073ead67de007",
+    "archive": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-order\\Stride-0.6.1-windows-x64.zip",
+    "archiveSha256": "743c77de3b9129856826bd390ab2e62e930412334a965330e650ca60f51306f3",
+    "sourceInputHashesMatch": true,
+    "zipIntegrity": true,
+    "applicationIconPreserved": true,
+    "nativeAcceptanceComplete": false
+  },
+  {
+    "architecture": "arm64",
+    "version": "0.6.1",
+    "machine": "0xAA64",
+    "executable": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-order\\arm64\\Stride.exe",
+    "sha256": "404a4532fb3f9d15c2b05374dd0353b87e6fffc3bfbba64bae6ccf7ed24c881d",
+    "archive": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-order\\Stride-0.6.1-windows-arm64.zip",
+    "archiveSha256": "64dca68974f053808c0d804bd551d5735749eba0f27cdaf66251192b37137831",
+    "sourceInputHashesMatch": true,
+    "zipIntegrity": true,
+    "applicationIconPreserved": true,
+    "nativeAcceptanceComplete": false
+  }
+]

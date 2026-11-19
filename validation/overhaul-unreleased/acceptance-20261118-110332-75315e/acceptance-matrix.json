@@ -1,0 +1,68 @@
+[
+  {
+    "area": "Lens artwork",
+    "state": "verified",
+    "evidence": "Original root PNGs match embedded data URIs and initial recovery hashes; dark/light DOM selection passed"
+  },
+  {
+    "area": "Rust automated tests",
+    "state": "partial",
+    "result": "91 run, 90 passed, 1 DPAPI error 2 under managed token; zero filtered; before final capture ordering change",
+    "evidence": "rust-tests.txt"
+  },
+  {
+    "area": "Shell DOM",
+    "state": "verified",
+    "result": "291 passed at 1280x850, 640x450 and 1920x1080 requested sizes; native operations are recorded, not executed"
+  },
+  {
+    "area": "PowerShell syntax",
+    "state": "verified",
+    "result": "13 scripts parse without errors"
+  },
+  {
+    "area": "Native UI self-test JavaScript syntax",
+    "state": "verified-syntax-only",
+    "evidence": "native-script-syntax/result.html"
+  },
+  {
+    "area": "Previous-package preservation",
+    "state": "verified",
+    "result": "Existing synthetic package rejected; sentinel bytes unchanged"
+  },
+  {
+    "area": "Production CSV import",
+    "state": "passed-native-component",
+    "result": "11 production parser/worker/DPAPI checks passed on normal Windows; file-picker and full onboarding import remain manual"
+  },
+  {
+    "area": "Windows verification and vault-to-form fill",
+    "state": "passed-native-component",
+    "result": "15 checks passed including actual denial then approval, isolated fill/no submit, explicit capture/save, origin change and persistence; full product prompt UI remains manual"
+  },
+  {
+    "area": "MV3 extension APIs and restart",
+    "state": "passed-native-component",
+    "result": "8 install + 13 restart checks passed: content scripts, storage marker persistence, service worker messaging, options, disable/re-enable/remove and scope isolation. Chrome actions/store not implemented"
+  },
+  {
+    "area": "Browser themes, background and restart",
+    "state": "passed-native-automated",
+    "result": "93 initial + 9 restart UI checks passed, including native wallpaper/theme/favorites/search persistence and first-run skip"
+  },
+  {
+    "area": "Lens website capture/repeated selection",
+    "state": "partial-native-pending-followup",
+    "result": "Prior native source-pixel captures passed. New automatic mode, sidecar lifecycle and DOMContentLoaded readiness need the next native UI/live run."
+  },
+  {
+    "area": "Live Lens providers, DPI and split view",
+    "state": "pending-manual",
+    "result": "User observed initial Google new-tab search, then website/repeat failure and an unwanted provider tab. Follow-up fixes are implemented; full live acceptance is not passed."
+  },
+  {
+    "area": "Release approval/version advance",
+    "state": "pending",
+    "result": "Version remains 0.6.1; no publishing or commits"
+  }
+]

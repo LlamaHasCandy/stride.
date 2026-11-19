@@ -1,0 +1,46 @@
+[
+  {
+    "requestedWindow": "1280x850",
+    "checks": 287,
+    "passed": true,
+    "actualViewport": {
+      "width": 1264,
+      "height": 699,
+      "deviceScale": 1
+    },
+    "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-1280-handoff-20261118-103653-4ef442"
+  },
+  {
+    "requestedWindow": "640x450",
+    "checks": 287,
+    "passed": true,
+    "actualViewport": {
+      "width": 624,
+      "height": 299,
+      "deviceScale": 1
+    },
+    "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-640-450-handoff-20261118-103653-4ef442"
+  },
+  {
+    "requestedWindow": "900x850",
+    "checks": 287,
+    "passed": true,
+    "actualViewport": {
+      "width": 884,
+      "height": 699,
+      "deviceScale": 1
+    },
+    "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-900-handoff-20261118-103653-4ef442"
+  },
+  {
+    "requestedWindow": "1920x1080",
+    "checks": 287,
+    "passed": true,
+    "actualViewport": {
+      "width": 1904,
+      "height": 929,
+      "deviceScale": 1
+    },
+    "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-1920-1080-handoff-20261118-103653-4ef442"
+  }
+]

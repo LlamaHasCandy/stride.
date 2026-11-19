@@ -1,0 +1,27 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261116191321
+Username: DESKTOP-U8L8FVO\CodexSandboxOffline
+RunAs User: DESKTOP-U8L8FVO\CodexSandboxOffline
+Configuration Name: 
+Machine: DESKTOP-U8L8FVO (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+Start-Transcript -LiteralPath 'validation/0.6.1/release-builds.txt' -Force | Out-Null; try { & ([scriptblock]::Create([IO.File]::ReadAllText('scripts/build-windows.ps1'))) -ProjectDirectory (Get-Location).Path -OutputDirectory (Join-Path (Get-Location).Path 'dist/0.6.1') -Offline } finally { Stop-Transcript | Out-Null }
+Process ID: 8808
+PSVersion: 5.1.19041.3031
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3031
+BuildVersion: 10.0.19041.3031
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+Built and verified x64 at C:\users\Newsy\Documents\AirFlight-Wry-Test\dist\0.6.1\x64
+
+Built and verified arm64 at C:\users\Newsy\Documents\AirFlight-Wry-Test\dist\0.6.1\arm64
+**********************
+Windows PowerShell transcript end
+End time: 20261116191540
+**********************

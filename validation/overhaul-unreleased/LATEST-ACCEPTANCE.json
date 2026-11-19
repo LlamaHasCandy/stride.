@@ -1,0 +1,8 @@
+{
+  "version": "0.6.1",
+  "status": "unreleased-acceptance-candidate",
+  "executable": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\review-packages\\x64\\Stride.exe",
+  "sha256": "3f6be48e22762124789c41aab9afa1fa6e2a6f5f76fa38b62ebb06e172018d91",
+  "evidence": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e",
+  "releaseAccepted": false
+}

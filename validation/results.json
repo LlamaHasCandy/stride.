@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0",
+  "nativeAcceptance": [
+    {
+      "Private": false,
+      "Result": {
+        "error": "AirFlight could not load its local interface (WebView2 status 9). See %LOCALAPPDATA%\\AirFlight\\startup.log.",
+        "passed": false,
+        "stage": "native startup"
+      },
+      "ProfilePersisted": true,
+      "Artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\ui-acceptance-b2a0eb4b0cd343a1b2a081f14ca565bf"
+    },
+    {
+      "Private": true,
+      "Result": {
+        "error": "AirFlight could not load its local interface (WebView2 status 9). See %LOCALAPPDATA%\\AirFlight\\startup.log.",
+        "passed": false,
+        "stage": "native startup"
+      },
+      "ProfilePersisted": false,
+      "Artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\ui-acceptance-cacf89d782064c3ea5fcc8829288e98a"
+    }
+  ],
+  "behaviorTests": {
+    "passed": 11,
+    "excluded": [
+      "encrypted_credential_roundtrip (known sandbox DPAPI failure)"
+    ]
+  },
+  "uiLogic": {
+    "passed": true,
+    "routes": 9,
+    "checks": [
+      "new-tab placement",
+      "collapsed rail",
+      "command search/Enter",
+      "middle-click close",
+      "private vault restrictions",
+      "download pause/status",
+      "permission dispatch",
+      "drag preserved during background updates"
+    ]
+  }
+}

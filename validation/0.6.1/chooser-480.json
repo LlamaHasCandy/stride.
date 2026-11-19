@@ -1,0 +1,1 @@
+{"passed":true,"checks":["profile cards and add profile render","profile names are inert text","profile search filters cards","profile selection sends stable ID and startup choice","create view hides profile collection","create profile sends validated identity fields","cancel never selects a profile","cards fit viewport"]}

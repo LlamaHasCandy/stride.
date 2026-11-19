@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Architecture":  "x64",
+        "FilesVerified":  13,
+        "ZIP_SHA256":  "6A2D13CE3B46E6F228DDDAC5830B00225ADE35EFD015BED9F846A056B33796A1"
+    },
+    {
+        "Architecture":  "arm64",
+        "FilesVerified":  12,
+        "ZIP_SHA256":  "A0329C1A417A8B7867CB867F56F0368107ABE4EA430A73BD150F0DD488E30FB9"
+    }
+]

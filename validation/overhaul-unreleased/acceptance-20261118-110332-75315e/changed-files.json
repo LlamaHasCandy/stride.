@@ -1,0 +1,162 @@
+[
+  {
+    "path": "src\\acceptance_fixture.rs",
+    "kind": "added",
+    "sha256": "085f204c6fad194aee9121a6497953fa6bf1d55d7acd78311b81595e0358b644"
+  },
+  {
+    "path": "src\\credential_acceptance.rs",
+    "kind": "added",
+    "sha256": "e4ff66abc63b96241e6cf11fcb741d2010fb1175d6470cbb5ff6f9951af6fcb7"
+  },
+  {
+    "path": "src\\icons.js",
+    "kind": "modified",
+    "sha256": "a9c27ad858593602d1bfcff8a4c08f119b82cf48679c6560e351779f8349f813"
+  },
+  {
+    "path": "src\\import_acceptance.rs",
+    "kind": "added",
+    "sha256": "8f6e9632f4aacae2b4cb8ca50eddba59be55c89c9584e68da887f554abd6af9d"
+  },
+  {
+    "path": "src\\lens-ui.js",
+    "kind": "modified",
+    "sha256": "2f25c2631dd41c1d31e227ae73e9a9c21ac8c2ddb6d2c47e9e4704613ec3cb87"
+  },
+  {
+    "path": "src\\lens-upload.js",
+    "kind": "modified",
+    "sha256": "c565f28886fb513795c9f4964a396b0af6b3fa3d9f2198a3460a6fceab16b648"
+  },
+  {
+    "path": "src\\lens.css",
+    "kind": "modified",
+    "sha256": "f1eca20de89a97c1e631654f9973f539231ee887d8ade8b60839626efa9f4a51"
+  },
+  {
+    "path": "src\\lens.rs",
+    "kind": "modified",
+    "sha256": "7d1e65065db9b9c154f0235627aaa4a709124d0aae795646269b29191f0135b1"
+  },
+  {
+    "path": "src\\main.rs",
+    "kind": "modified",
+    "sha256": "c155c7b470d86cd549052c9f99137f6543852c2a5734d1bb2dfcdbc0e6ec6959"
+  },
+  {
+    "path": "src\\model.rs",
+    "kind": "modified",
+    "sha256": "b5ed6bccf851e18a5ef7d15721d9cbd84ee84e95ba48626a2df020d1f71dd477"
+  },
+  {
+    "path": "src\\navigation_epoch.rs",
+    "kind": "modified",
+    "sha256": "de5e7c2f25802282888271eea4a910ac036d6798dcc35f46236d38ddc0f4f027"
+  },
+  {
+    "path": "src\\product-ui.js",
+    "kind": "modified",
+    "sha256": "b38090c22fb88d8e15e7763a647247ab1c69c3d814130e0cfc10a8476f993164"
+  },
+  {
+    "path": "src\\ui-self-test.js",
+    "kind": "modified",
+    "sha256": "5a757894c46baeef2b8c03c3622ee020e7caf55e0158144a6068985c08f29c71"
+  },
+  {
+    "path": "scripts\\build-windows.ps1",
+    "kind": "modified",
+    "sha256": "e56f981a2193f9b2c9f9623955d848b2773eae3c64c731570fd066cc2a5da708"
+  },
+  {
+    "path": "scripts\\chromium-ui-test.js",
+    "kind": "modified",
+    "sha256": "d646fe2acfc6e59898664f1f0360363030893339fcd4d0f6a3cef8f15ab872ad"
+  },
+  {
+    "path": "scripts\\retest-acceptance.cmd",
+    "kind": "added",
+    "sha256": "a475f100fc12401160cc7572754ba6fb70cdb82ffd3780a39e5770cf5224368c"
+  },
+  {
+    "path": "scripts\\run-acceptance.cmd",
+    "kind": "added",
+    "sha256": "6c381d184507c42e88c3b3e97e199b8d472e35245f2d52072bda1dd4206aa356"
+  },
+  {
+    "path": "scripts\\smoke-ui.ps1",
+    "kind": "modified",
+    "sha256": "7f1c6a649155672cee4c82238912772978f524914be3e4807c8afd00b91bd4a3"
+  },
+  {
+    "path": "scripts\\test-chromium-ui.ps1",
+    "kind": "modified",
+    "sha256": "35c512eb050ed59d0f227a3d7ae6f8cf6d22e6e037edaab9a3e9aa4454bd77b1"
+  },
+  {
+    "path": "scripts\\test-lens.cmd",
+    "kind": "added",
+    "sha256": "acb29a9093f083f506a79b0aee0c24d2f4e0b8132e7b24ab6f91db089b90d1a0"
+  },
+  {
+    "path": "scripts\\test-release-acceptance.ps1",
+    "kind": "added",
+    "sha256": "cd988c8924cb2192d1c8f474d96da87f610dcb8064cb0585245df0b51901eb47"
+  },
+  {
+    "path": "assets\\lens-icons.js",
+    "kind": "added",
+    "sha256": "8c9968f194e878b373476e0b1c5e56fb3d07fa930758770d79617afeee0a4702"
+  },
+  {
+    "path": "examples\\extension_acceptance.rs",
+    "kind": "added",
+    "sha256": "34fb7827b8a5f5ecba9e9d6ba6317f8b74134a3a85225eaf72fc262176a1f30a"
+  },
+  {
+    "path": "ACCEPTANCE-REPORT.md",
+    "kind": "added",
+    "sha256": "bb70e46ba25584886d38e74bc2e9fe372bd510c508ca757f11ffa0ed15a56ba2"
+  },
+  {
+    "path": "EXTENSIONS-COMPATIBILITY.md",
+    "kind": "modified",
+    "sha256": "dd65b5df372d119ff85314f9724e517048b03d969b129ddb4574935ea5da1d67"
+  },
+  {
+    "path": "ICONS-0.7.0.md",
+    "kind": "modified",
+    "sha256": "dc46b17564af553dc27e692eb4c2d652b7cb73b0c806d5dec6ae9ab041f31822"
+  },
+  {
+    "path": "IMPLEMENTATION.md",
+    "kind": "modified",
+    "sha256": "c874cde18558cfebbc0d011c2b792cd92a993774aaab026d559493eb1995347f"
+  },
+  {
+    "path": "OVERHAUL-FILES.md",
+    "kind": "modified",
+    "sha256": "17ca120e3fae2b957e142d02f6e821ff7be98c41e5ee844b0aac4828385701d9"
+  },
+  {
+    "path": "OVERHAUL-REPORT.md",
+    "kind": "modified",
+    "sha256": "1b4bee44bc6caa84e75e84ecd5c9791a143d279b5d1223855d57dcf28735cc03"
+  },
+  {
+    "path": "OVERHAUL-STATUS.md",
+    "kind": "modified",
+    "sha256": "ccd1bdbda3c3d0e2755bdcd5aa6f51c109532ce1891747a72a169b6a0481a756"
+  },
+  {
+    "path": "SECURITY-INTEGRATION.md",
+    "kind": "modified",
+    "sha256": "ea4c655501f43aa17fec47945e151bfb6b613cf29ace17a7b65eced80032668f"
+  },
+  {
+    "path": "VALIDATION.md",
+    "kind": "modified",
+    "sha256": "9515410cc47ed40beba8cc4621fb492b371c62655ca3f4c1ca9f283e469a7f40"
+  }
+]

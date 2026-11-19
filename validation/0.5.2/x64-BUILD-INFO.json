@@ -1,0 +1,216 @@
+﻿{
+    "Product":  "Stride",
+    "Version":  "0.5.2",
+    "Architecture":  "x64",
+    "PEMachine":  "0x8664",
+    "ExecutableSHA256":  "65EB6670F125C0EBDC47C999F768F622AD1765B66851D16793B040367DE7278C",
+    "IconSHA256":  "7947186CD197CC44C6045C4C7DAC8EC96FF9882D3C72AE9C100BB6278EC9CEEC",
+    "EmbeddedIconFrameMatches":  true,
+    "ValidationReference":  "VALIDATION.md",
+    "SourceFiles":  [
+                        {
+                            "Path":  "Cargo.toml",
+                            "SHA256":  "1859D8E178F0F0C807BEC64463BA9532D2031778A046A6CC50AA7FED9F194622"
+                        },
+                        {
+                            "Path":  "Cargo.lock",
+                            "SHA256":  "6E40545BBF48722215BF28634FBF0B2144B5DA1C22194B312C669A0E321E456F"
+                        },
+                        {
+                            "Path":  "build.rs",
+                            "SHA256":  "92F37629C7D936FA771764E3CE70992E0EF7ECC92DFC1245B9C676CC0B69B779"
+                        },
+                        {
+                            "Path":  "wfwefewfwef V2.png",
+                            "SHA256":  "FDBC2F5F9F592E51E0E55E9060BB080418ECE56AA3AA01110EFB12C84C063952"
+                        },
+                        {
+                            "Path":  "stride.ico",
+                            "SHA256":  "7947186CD197CC44C6045C4C7DAC8EC96FF9882D3C72AE9C100BB6278EC9CEEC"
+                        },
+                        {
+                            "Path":  "assets\\stride-icon.rgba",
+                            "SHA256":  "735111F294329E90D57EC0068C272F34729CFECBA0AA7B358635630C64F7134D"
+                        },
+                        {
+                            "Path":  "assets\\stride-icon.js",
+                            "SHA256":  "EF765FB8973E5AF239A220C93E3B35131FB98AAA268DEE7ECE812BF34F70AD4C"
+                        },
+                        {
+                            "Path":  "assets\\vendor\\zxcvbn-4.4.2.js",
+                            "SHA256":  "32C4EFB6696A734E31B795B2435450066A547C3F6DF3003DDA36ED956312B1A3"
+                        },
+                        {
+                            "Path":  "assets\\vendor\\zxcvbn-LICENSE.txt",
+                            "SHA256":  "3F97D77969068F420F67FA662B3E5B059C271AFA5503B5921FDD673AA40FE0B4"
+                        },
+                        {
+                            "Path":  "src\\address.js",
+                            "SHA256":  "BCF9C1A010110BB9AB00B9A1CBF751548572C6FF7132190F7F85586362CA3E38"
+                        },
+                        {
+                            "Path":  "src\\bridge.rs",
+                            "SHA256":  "45F46FC30DA5EBEF2E1F02C8C7DBF71BD793B1F44C327A832DB31BD50FE68EF3"
+                        },
+                        {
+                            "Path":  "src\\chrome.css",
+                            "SHA256":  "106D358038803475E062D30CE90875E273874576A4B844917A8E71AA27FCC79C"
+                        },
+                        {
+                            "Path":  "src\\chrome_import.rs",
+                            "SHA256":  "2F889277388B869AE1DC3369DEB718CE078947755D339B97FE0C201DE48BADDB"
+                        },
+                        {
+                            "Path":  "src\\clipboard.rs",
+                            "SHA256":  "1B293246D8C7DFDF96991EA72AF5962B0E6725781CAD7C6F67C3FD20DCC91E34"
+                        },
+                        {
+                            "Path":  "src\\context_menu.rs",
+                            "SHA256":  "BAFB2913660A46CF38D79558768A5FB3F209DC280B135B29C3BA9C77AC2C8938"
+                        },
+                        {
+                            "Path":  "src\\crypto.rs",
+                            "SHA256":  "610846A4D535EA21C26E33C48237F1C828A2B8F8DE6F4470C83E925898D8C4EE"
+                        },
+                        {
+                            "Path":  "src\\database.rs",
+                            "SHA256":  "364A24DB44C054DBE78E8D717BC00B4E11CB1A45E9A3D1376FCBF88184DF06F1"
+                        },
+                        {
+                            "Path":  "src\\diagnostics.rs",
+                            "SHA256":  "FF42D27614D58E37FFCBD4451BB4D990D87677B5150B087CD8B98B01929F80DF"
+                        },
+                        {
+                            "Path":  "src\\import-ui.js",
+                            "SHA256":  "98BFEADBFD30BF0CB04448BDC996979A8C0481B3C94CEEACE54651B20966B371"
+                        },
+                        {
+                            "Path":  "src\\isolation_probe.rs",
+                            "SHA256":  "995CCAB2A96FABEDC3EC0CECF5D26BF96296A0D2EA35CBCA028B32E9F9646B5D"
+                        },
+                        {
+                            "Path":  "src\\main.rs",
+                            "SHA256":  "8A4F475682EE007A8AC14F4745F58F5B5494E5E0A7B54CF902574BBF3356F11F"
+                        },
+                        {
+                            "Path":  "src\\model.rs",
+                            "SHA256":  "672ED68DC19C681FF09E9E37B875E53C606077BB30F6A5CC316F775194038F92"
+                        },
+                        {
+                            "Path":  "src\\native.rs",
+                            "SHA256":  "74EDE8A052ED918CF655937FC22934169FF6C4533A2C9A107AF104221CDC6DD5"
+                        },
+                        {
+                            "Path":  "src\\newtab.css",
+                            "SHA256":  "89F5C77EBBD7A85B4B568776CA4C2C183DE0F5DC8101245E3C3A1257F0E1C45A"
+                        },
+                        {
+                            "Path":  "src\\newtab.js",
+                            "SHA256":  "6DD6D33CF7138C4F86F333F1C30C2A952FF72D6CB4D922A97A8E640CEE6B4681"
+                        },
+                        {
+                            "Path":  "src\\new_tab.rs",
+                            "SHA256":  "411DA9FE855A3B218B8675CDAE6DAD66749396E277E589CA03C453C413D9AE98"
+                        },
+                        {
+                            "Path":  "src\\password-check.html",
+                            "SHA256":  "7151FA3046D45C5C37830735F3700E501B24B7A2C13775DEDC45BCA043C5A0B7"
+                        },
+                        {
+                            "Path":  "src\\persistence.rs",
+                            "SHA256":  "2B3F0D4266F9FF20EBA8CE4E0B0D2C8B783B062C061C60C67065FCCB4E84BEE5"
+                        },
+                        {
+                            "Path":  "src\\pip.js",
+                            "SHA256":  "A099662109E6BCA351B07D5D802D8FC4B9F959133C9290A0DAA5A74EEC1058FB"
+                        },
+                        {
+                            "Path":  "src\\preferences.rs",
+                            "SHA256":  "3AB234362CA337422671CF6E16CAA2DC45BD4E7858BB6EB8C10BD2C727A5DE09"
+                        },
+                        {
+                            "Path":  "src\\private_session.rs",
+                            "SHA256":  "4D5CB9A41EAC69F9F0950F6AC7DF467BBE37B416459121DC98B0A6ED847AABC5"
+                        },
+                        {
+                            "Path":  "src\\product-ui.js",
+                            "SHA256":  "B141140E982D4BE84A1C1CB8F20DE7068CC68B606508CA2BE6E8089A5802460D"
+                        },
+                        {
+                            "Path":  "src\\product.css",
+                            "SHA256":  "2BAC52FBFCB4A8A6CCA4BB7F69375B9049690083142DC5644F6F97E7FBC049B9"
+                        },
+                        {
+                            "Path":  "src\\profile.rs",
+                            "SHA256":  "E2296007D622E98DA65E2EA3BC6FDE872ED5A5F02E27829210B738FE373F2359"
+                        },
+                        {
+                            "Path":  "src\\profiles.rs",
+                            "SHA256":  "BF35961B54E7FAAD2082EAAEDBE7461DC4AF95E8BF4CA197DD16890F8122B568"
+                        },
+                        {
+                            "Path":  "src\\profile_windows.rs",
+                            "SHA256":  "23901577871CD9221247BF675D87D17042774C0B8631EA8A37A7C39C61FF6AD7"
+                        },
+                        {
+                            "Path":  "src\\reader.js",
+                            "SHA256":  "57CB910B2367E63CED3ED94ADF41D41F62FF56806E56473316A89B757E7DF70A"
+                        },
+                        {
+                            "Path":  "src\\reset_startup.rs",
+                            "SHA256":  "F7F5416AC7AC323B2FA7D11AFE5B3060AAEC3FF631F56057BD46E39810E3698D"
+                        },
+                        {
+                            "Path":  "src\\resources.rs",
+                            "SHA256":  "583EE7175652E72499598F65297CA84CC3F3702D0A7BCBD3D4D98A3B340340A5"
+                        },
+                        {
+                            "Path":  "src\\shell.html",
+                            "SHA256":  "A63454A0669A0BBC550541550B696582D40A6F737CD366703450E433933D34C6"
+                        },
+                        {
+                            "Path":  "src\\shell.js",
+                            "SHA256":  "C5CF72B841B53A0C32309F65EEAF4B0230E7C62020B4B5F574011F201AAC0A94"
+                        },
+                        {
+                            "Path":  "src\\shortcuts.js",
+                            "SHA256":  "91B4B2CBBC9F319CB1715EC62E5A64C7327DC468A9A3297B293BFBC9B1A7D80A"
+                        },
+                        {
+                            "Path":  "src\\sidebar_overlay.rs",
+                            "SHA256":  "FA4C681C4C55B653516BE707C6E2ABB1E06A45CB66FED9C11AE659F912E32A7B"
+                        },
+                        {
+                            "Path":  "src\\spaces.rs",
+                            "SHA256":  "8627A8F7CBBECE994EBCD4D759F4B91869CA530208D5FEDC8C0519AC9D40BFEC"
+                        },
+                        {
+                            "Path":  "src\\storage_identity.rs",
+                            "SHA256":  "7435DCE1622078568465A6FD2577AD0C867FF9EDCAA337DF99BA0EF0ADE6EEC8"
+                        },
+                        {
+                            "Path":  "src\\ui-self-test.js",
+                            "SHA256":  "0E69DEB8239860C2A7F2E7C6B96786821EB61AAA52C675918E01FB40F59ECDA9"
+                        },
+                        {
+                            "Path":  "src\\vault-ui.js",
+                            "SHA256":  "0A1522A5105EBB158C57BB786CF790B09A31494086580E024ADA39A7C312AB6E"
+                        },
+                        {
+                            "Path":  "src\\vault.rs",
+                            "SHA256":  "9AA93D444159C6DCB8A1E7206ADACBEFAEC51D838A86850BB0418DAF8BAF33E1"
+                        },
+                        {
+                            "Path":  "src\\vault_worker.rs",
+                            "SHA256":  "B8AEDBC31D8E6968E46C02228A349A7C9D9F03842E40E1D0272C3B1DE99950AB"
+                        },
+                        {
+                            "Path":  "src\\web_policy.rs",
+                            "SHA256":  "9CEE490ABA524D53CA217EA127FED7E6EBA94F13DC44FBC9AB930F768EA484D3"
+                        },
+                        {
+                            "Path":  "src\\window_frame.rs",
+                            "SHA256":  "0F73333D22EAB65310CA7E213E7E2D4081DE69E55DA09D356E450C11F9A7E0B5"
+                        }
+                    ]
+}

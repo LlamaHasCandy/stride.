@@ -1,0 +1,22 @@
+[
+  {
+    "arch": "x64",
+    "version": "0.6.1",
+    "machine": "0x8664",
+    "exeSha256": "3f6be48e22762124789c41aab9afa1fa6e2a6f5f76fa38b62ebb06e172018d91",
+    "archiveSha256": "5ef5ed4f819a721828d268c94c9c884274836f455237121f2e53ed9d971e481d",
+    "compiledInputsMatch": true,
+    "originalApplicationIconPreserved": true,
+    "nativeFollowupPending": true
+  },
+  {
+    "arch": "arm64",
+    "version": "0.6.1",
+    "machine": "0xAA64",
+    "exeSha256": "09228cabc69f75c0f92933bd6573d89a994bc9192a27d0342b1941f575515006",
+    "archiveSha256": "f08173bede863b9b5a7321e7e498bcde95e4cfdbf7493f9666347d4c73150002",
+    "compiledInputsMatch": true,
+    "originalApplicationIconPreserved": true,
+    "nativeFollowupPending": true
+  }
+]

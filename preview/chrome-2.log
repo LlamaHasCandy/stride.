@@ -1,0 +1,9 @@
+[11992:6648:1114/234803.715:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: The system cannot find the file specified. (0x2)
+[11992:5036:1114/234803.749:ERROR:chrome\installer\util\google_update_settings_win.cc:270] Failed opening key Software\Google\Update\ClientStateMedium\{8A69D345-D564-463c-AFF1-A69D9E530F96} to set usagestats; result: 5
+[11992:8796:1114/234803.821:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[11992:13892:1114/234803.911:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[11992:8208:1114/234803.953:ERROR:gpu\ipc\service\gpu_channel_manager.cc:970] ContextResult::kFatalFailure: Failed to create shared context for virtualization.
+[11992:10632:1114/234804.059:ERROR:services\device\public\cpp\geolocation\system_geolocation_source_win.cc:251] Failed to get location access status: The parameter is incorrect. (0x80070057)
+[11992:6648:1114/234834.574:ERROR:components\webapps\browser\web_contents\web_app_url_loader.cc:285] Error loading about:blank page took too long to load.
+[11992:6648:1114/234904.646:ERROR:components\webapps\browser\web_contents\web_app_url_loader.cc:285] Error loading about:blank page took too long to load.
+[11992:6648:1114/234934.755:ERROR:components\webapps\browser\web_contents\web_app_url_loader.cc:285] Error loading about:blank page took too long to load.

@@ -1,0 +1,11 @@
+﻿{
+    "Private":  false,
+    "Result":  {
+                   "error":  "Stride could not load its local interface (WebView2 status 9). See startup.log in your browser profile folder.",
+                   "passed":  false,
+                   "stage":  "native startup"
+               },
+    "Restart":  null,
+    "ProfilePersisted":  true,
+    "Artifacts":  "C:\\users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\ui-acceptance-d3acb7958b6244b0b65301a3ce90da80"
+}

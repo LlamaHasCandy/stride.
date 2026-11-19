@@ -1,0 +1,8 @@
+Native UI acceptance failed; see the result and startup log above.
+At line:36 char:66
++ ... rt.passed)){throw "Native UI acceptance failed; see the result and st ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Native UI accep...rtup log above.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Native UI acceptance failed; see the result and startup log above.
+ 
+

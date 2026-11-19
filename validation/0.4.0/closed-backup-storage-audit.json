@@ -1,0 +1,93 @@
+{
+    "root":  "C:\\Users\\Newsy\\Documents\\Stride-profile-backups\\default-20261115-223741-46a0a71f",
+    "legacyVaultRecords":  0,
+    "recordedVisits":  0,
+    "bookmarks":  0,
+    "onboardingFieldPresent":  false,
+    "databases":  [
+                      {
+                          "path":  "Private\\4400-1794713622195\\Content\\EBWebView\\Default\\History",
+                          "bytes":  258048,
+                          "tableCount":  30,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "Private\\4400-1794713622195\\Content\\EBWebView\\Default\\Login Data",
+                          "bytes":  43008,
+                          "tableCount":  9,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "Private\\4400-1794713622195\\Content\\EBWebView\\Default\\Network\\Cookies",
+                          "bytes":  20480,
+                          "tableCount":  2,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "Private\\4400-1794713622195\\UI\\EBWebView\\Default\\History",
+                          "bytes":  258048,
+                          "tableCount":  30,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "Private\\4400-1794713622195\\UI\\EBWebView\\Default\\Login Data",
+                          "bytes":  43008,
+                          "tableCount":  9,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "Private\\4400-1794713622195\\UI\\EBWebView\\Default\\Network\\Cookies",
+                          "bytes":  20480,
+                          "tableCount":  2,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "UIWebView2\\EBWebView\\Default\\History",
+                          "bytes":  258048,
+                          "tableCount":  30,
+                          "recordCount":  2,
+                          "error":  null
+                      },
+                      {
+                          "path":  "UIWebView2\\EBWebView\\Default\\Login Data",
+                          "bytes":  43008,
+                          "tableCount":  9,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "UIWebView2\\EBWebView\\Default\\Network\\Cookies",
+                          "bytes":  20480,
+                          "tableCount":  2,
+                          "recordCount":  1,
+                          "error":  null
+                      },
+                      {
+                          "path":  "WebView2\\EBWebView\\Default\\History",
+                          "bytes":  458752,
+                          "tableCount":  30,
+                          "recordCount":  104,
+                          "error":  null
+                      },
+                      {
+                          "path":  "WebView2\\EBWebView\\Default\\Login Data",
+                          "bytes":  43008,
+                          "tableCount":  9,
+                          "recordCount":  0,
+                          "error":  null
+                      },
+                      {
+                          "path":  "WebView2\\EBWebView\\Default\\Network\\Cookies",
+                          "bytes":  77824,
+                          "tableCount":  2,
+                          "recordCount":  121,
+                          "error":  null
+                      }
+                  ]
+}

@@ -1,0 +1,13 @@
+{
+    "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\credential-acceptance-c27bb31ed6bd4c9f98bb2cc80fac5540",
+    "authenticationPromptTested":  false,
+    "checks":  {
+                   "focus_notice_contains_no_password":  true,
+                   "production_worker_saved_profile_credential":  true
+               },
+    "errors":  [
+                   "The FIRST verification was approved; cancel it to test the denial path"
+               ],
+    "passed":  false,
+    "scope":  "Interactive production vault worker and actual Windows verification (first denied, second approved), isolated-world HTTPS fill and submission capture, synthetic data only. Does not test the complete browser save/account-selection UI or arbitrary live login forms."
+}

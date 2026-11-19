@@ -1,0 +1,3 @@
+SystemTime { intervals: 134392692316742324 } startup: creating native window
+SystemTime { intervals: 134392692445274905 } shell: navigation success=false status=9
+SystemTime { intervals: 134392692445279968 } Stride could not load its local interface (WebView2 status 9). See startup.log in your browser profile folder.

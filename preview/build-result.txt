@@ -1,0 +1,7 @@
+AirFlight 0.2.0: x64 and ARM64 optimized releases compiled and PE types verified.
+11 Rust behavior tests passed; existing DPAPI test excluded due known sandbox failure.
+9 UI route logic checks and keyboard/download/permission/drag dispatch checks passed.
+Actual normal/private native acceptance failed at WebView2 startup status 9.
+Private failed-startup run did not write profile.json; full browsing isolation unverified.
+Visual preview: preview/index.html (sample data only).
+Packages and detailed reports: dist/0.2.0/.

@@ -1,0 +1,30 @@
+{
+    "passed":  false,
+    "applicationVersion":  "0.6.1",
+    "sourceExecutable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-routes\\x64\\Stride.exe",
+    "selectedChecks":  "Lens",
+    "windowsConsentRequested":  false,
+    "notRun":  [
+                   "Password CSV import",
+                   "Windows verification and vault-to-form fill",
+                   "Native UI and browser restart",
+                   "Extension APIs and restart"
+               ],
+    "scope":  "Synthetic workspace data only. No personal profiles opened. Only checks explicitly recorded below are verified. User-observed Lens acceptance applies only to that provider/session. Native file-picker interaction, full browser password prompt UI, other live providers and physical ARM64 execution remain separate acceptance. Skipped checks are not accepted.",
+    "results":  [
+                    {
+                        "name":  "google-lens-manual",
+                        "passed":  false,
+                        "verificationLevel":  "user-observed",
+                        "provider":  "google",
+                        "firstSearch":  "y",
+                        "repeatedSearch":  "untested",
+                        "details":  "I went to a website and stride stride lens and nothing happened no image uploaded, i also notice that the google tab still showed up i have yet to test other provideres. When your reading this please also make a option in settings to have it automaticly screenshot when you use stride lens",
+                        "profile":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\lens-manual-a5e8e5978f044ef0aac444818afa2474",
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-f7c10869c25745a5895ac2b5b5ff1c4f\\binaries\\Stride.exe",
+                        "sha256":  "872A4B22AC9F2651CFA8DF20F0488E7BDEB5E1F228840861F78A8E869965A600",
+                        "scope":  "Manual signed-out Google Lens only; no claim about AI providers, arbitrary websites or all DPI values."
+                    }
+                ],
+    "evidence":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-f7c10869c25745a5895ac2b5b5ff1c4f"
+}

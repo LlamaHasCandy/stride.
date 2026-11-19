@@ -1,0 +1,111 @@
+{
+    "passed":  true,
+    "applicationVersion":  "0.6.1",
+    "sourceExecutable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-order\\x64\\Stride.exe",
+    "selectedChecks":  "Affected",
+    "windowsConsentRequested":  true,
+    "notRun":  [
+                   "Password CSV import",
+                   "Native UI and browser restart"
+               ],
+    "scope":  "Synthetic workspace data only. No personal profiles opened. Live Lens providers, native file-picker interaction, full browser password prompt UI and physical ARM64 execution require separate acceptance. Skipped checks are not accepted.",
+    "results":  [
+                    {
+                        "name":  "extensions-install",
+                        "passed":  true,
+                        "timedOut":  false,
+                        "exitCode":  0,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-10e6ef357041438d9aad9d01deba58cb\\binaries\\extension_acceptance.exe",
+                        "sha256":  "194E295A72CA3889955886EA9F579127676855F7CE2F4008221B76200E069D43",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\extension-acceptance-bfc67bb780b64effa51745b8e142a98a",
+                                       "checks":  {
+                                                      "content_script_executed":  true,
+                                                      "extension_options_executes_in_own_origin":  true,
+                                                      "native_mv3_installation":  true,
+                                                      "private_content_script_absent":  true,
+                                                      "profile_b_content_script_absent":  true,
+                                                      "profile_b_does_not_enumerate_profile_a_extension":  true,
+                                                      "service_worker_message_roundtrip":  true,
+                                                      "storage_local_roundtrip":  true
+                                                  },
+                                       "errors":  [
+
+                                                  ],
+                                       "passed":  true,
+                                       "phase":  "install",
+                                       "scope":  "Real WebView2 MV3 installation, scoped content script, runtime messaging, background worker, local storage and options page. Synthetic local HTTPS only; no browser-action UI or Chrome Web Store compatibility claim."
+                                   }
+                    },
+                    {
+                        "name":  "extensions-restart",
+                        "passed":  true,
+                        "timedOut":  false,
+                        "exitCode":  0,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-10e6ef357041438d9aad9d01deba58cb\\binaries\\extension_acceptance.exe",
+                        "sha256":  "194E295A72CA3889955886EA9F579127676855F7CE2F4008221B76200E069D43",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\extension-acceptance-bfc67bb780b64effa51745b8e142a98a",
+                                       "checks":  {
+                                                      "content_script_executed":  true,
+                                                      "disabled_content_script_absent":  true,
+                                                      "extension_options_executes_in_own_origin":  true,
+                                                      "installation_persisted_after_process_restart":  true,
+                                                      "private_content_script_absent":  true,
+                                                      "profile_b_content_script_absent":  true,
+                                                      "profile_b_does_not_enumerate_profile_a_extension":  true,
+                                                      "reenabled_content_script_and_worker_execute":  true,
+                                                      "removed_content_script_absent":  true,
+                                                      "removed_extension_absent_from_runtime":  true,
+                                                      "service_worker_message_roundtrip":  true,
+                                                      "storage_local_roundtrip":  true,
+                                                      "storage_survived_process_restart":  true
+                                                  },
+                                       "errors":  [
+
+                                                  ],
+                                       "passed":  true,
+                                       "phase":  "restart",
+                                       "scope":  "Real WebView2 MV3 installation, scoped content script, runtime messaging, background worker, local storage and options page. Synthetic local HTTPS only; no browser-action UI or Chrome Web Store compatibility claim."
+                                   }
+                    },
+                    {
+                        "name":  "windows-consent-fill",
+                        "passed":  true,
+                        "timedOut":  false,
+                        "exitCode":  0,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-10e6ef357041438d9aad9d01deba58cb\\binaries\\Stride.exe",
+                        "sha256":  "92891AD86AD67DAC6864804F05B2ED00A9AA3E3DF4B07C6A6D1073EAD67DE007",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\credential-acceptance-5fa8b487d9564dfe92b8c926110418b0",
+                                       "authenticationPromptTested":  true,
+                                       "checks":  {
+                                                      "autofill_did_not_submit":  true,
+                                                      "denied_verification_leaves_form_empty":  true,
+                                                      "explicit_submission_captured_expected_synthetic_only":  true,
+                                                      "filled_session_rejects_different_origin":  true,
+                                                      "first_verification_withheld_password":  true,
+                                                      "focus_notice_contains_no_password":  true,
+                                                      "isolated_agent_hidden_from_page":  true,
+                                                      "isolated_world_acknowledged_verified_fill":  true,
+                                                      "production_worker_saved_profile_credential":  true,
+                                                      "saved_credential_survives_worker_restart":  true,
+                                                      "second_verification_released_expected_synthetic_only":  true,
+                                                      "submitted_capture_saved_by_production_worker":  true,
+                                                      "submitted_form_disappearance_observed":  true,
+                                                      "verified_password_filled":  true,
+                                                      "verified_username_filled":  true
+                                                  },
+                                       "errors":  [
+
+                                                  ],
+                                       "passed":  true,
+                                       "scope":  "Interactive production vault worker and actual Windows verification (first denied, second approved), isolated-world HTTPS fill and submission capture, synthetic data only. Does not test the complete browser save/account-selection UI or arbitrary live login forms."
+                                   }
+                    }
+                ],
+    "evidence":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-10e6ef357041438d9aad9d01deba58cb"
+}

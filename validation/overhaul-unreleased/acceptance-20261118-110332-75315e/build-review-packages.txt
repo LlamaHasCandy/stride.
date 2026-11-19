@@ -1,0 +1,44 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261118131625
+Username: DESKTOP-U8L8FVO\CodexSandboxOffline
+RunAs User: DESKTOP-U8L8FVO\CodexSandboxOffline
+Configuration Name: 
+Machine: DESKTOP-U8L8FVO (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from pathlib import Path
+import json
+p=Path('ACCEPTANCE-REPORT.md');s=p.read_text(encoding='utf-8');s=s.replace('| Rust suite after sidecar/preferences/readiness additions | 95 run; 94 passed, 1 failed; 0 filtered |','| Current Rust suite after sidecar/preferences/readiness additions | 95 run; 94 passed, 1 failed; 0 filtered |');s=s.replace('304 passed at 1280x850 and 640x450; 1920x1080 recorded separately','304 passed at 1280x850, 640x450 and 1920x1080 requested sizes');p.write_text(s,encoding='utf-8')
+root=Path.cwd();run=json.loads((root/'build-tools/acceptance-current.json').read_text());evidence=Path(run['evidence']);entry='''
+
+### Automatic/sidecar build checkpoint - 2026-11-18
+Both Windows x64 and ARM64 release-mode builds completed for the automatic-capture/sidecar follow-up. Snapshot directory: validation/overhaul-unreleased/acceptance-20261118-110332-75315e/unreleased-packages-automatic-sidecar. x64 SHA256 3f6be48e22762124789c41aab9afa1fa6e2a6f5f76fa38b62ebb06e172018d91; ARM64 SHA256 09228cabc69f75c0f92933bd6573d89a994bc9192a27d0342b1941f575515006. Architecture, original application ICO, ZIP contents and compiled-input hashes verified, with identical inputs across architectures. No previous packages were replaced.
+
+Current automated verification: Rust 95 run / 94 passed / one managed DPAPI error 2 / zero filtered (rust-tests-auto-final.txt). Chromium DOM 304 passed at requested 640x450, 1280x850 and 1920x1080. PowerShell scripts parse without errors. Native password/import and extension proofs remain accepted at their documented component scope; current model/automatic-capture UI and live website/repeat retest is requested via test-lens.cmd and remains pending. All test data is synthetic or a deliberately selected signed-out public page. No personal profile was reset, no version advanced, and no publication occurred. Latest detailed scope is ACCEPTANCE-REPORT.md and acceptance-matrix.json.
+'''
+for name in ['OVERHAUL-STATUS.md','IMPLEMENTATION.md','VALIDATION.md']:
+ with (root/name).open('ab') as f:f.write(entry.encode('utf-8'))
+p=root/'OVERHAUL-FILES.md'
+with p.open('ab') as f:f.write(b'\n\n## Selected acceptance continuation - 2026-11-18\n\nThe current continuation adds the supplied Lens artwork and native acceptance probes, fixes Lens capture ordering and provider route guards, introduces transient sidecar ownership and opt-in visible-page capture, and hardens immutable packaging. The authoritative per-file inventory and hashes relative to the verified 135-file continuation checkpoint are in `validation/overhaul-unreleased/acceptance-20261118-110332-75315e/changed-files.json`. Generated profiles, console reports, screenshots, archives and binaries are evidence rather than application source. Existing earlier modifications are not attributed anew. See `ACCEPTANCE-REPORT.md` for exact verification scope.\n')
+print('Updated current build, verification and source-inventory documentation.')
+'@ | python
+$location=Get-Content -LiteralPath 'build-tools/acceptance-current.json' -Raw|ConvertFrom-Json;Start-Transcript -Path (Join-Path $location.evidence 'build-review-packages.txt')|Out-Null;try{& ([scriptblock]::Create([IO.File]::ReadAllText((Join-Path (Get-Location) 'scripts/build-windows.ps1')))) -ProjectDirectory (Get-Location).Path -OutputDirectory (Join-Path $location.evidence 'review-packages') -Architectures x64,arm64 -Offline}finally{Stop-Transcript|Out-Null}
+Process ID: 17880
+PSVersion: 5.1.19041.3031
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3031
+BuildVersion: 10.0.19041.3031
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+Built and verified x64 at C:\Users\Newsy\Documents\AirFlight-Wry-Test\validation\overhaul-unreleased\acceptance-20261118-110332-75315e\review-packages\x64
+
+Built and verified arm64 at C:\Users\Newsy\Documents\AirFlight-Wry-Test\validation\overhaul-unreleased\acceptance-20261118-110332-75315e\review-packages\arm64
+**********************
+Windows PowerShell transcript end
+End time: 20261118131632
+**********************

@@ -1,0 +1,26 @@
+[
+  {
+    "architecture": "x64",
+    "version": "0.6.1",
+    "machine": "0x8664",
+    "executable": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\review-packages\\x64\\Stride.exe",
+    "sha256": "3f6be48e22762124789c41aab9afa1fa6e2a6f5f76fa38b62ebb06e172018d91",
+    "archive": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\review-packages\\Stride-0.6.1-windows-x64.zip",
+    "archiveSha256": "4fe941414b66a3a4af26d2a2587e64c501efd10bde93d9cdc9b5cd2341b516ee",
+    "originalIcoPreserved": true,
+    "compiledInputsMatch": true,
+    "liveFollowupAccepted": false
+  },
+  {
+    "architecture": "arm64",
+    "version": "0.6.1",
+    "machine": "0xAA64",
+    "executable": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\review-packages\\arm64\\Stride.exe",
+    "sha256": "09228cabc69f75c0f92933bd6573d89a994bc9192a27d0342b1941f575515006",
+    "archive": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\review-packages\\Stride-0.6.1-windows-arm64.zip",
+    "archiveSha256": "9d10892d05d0f08441cbdea71e47e973891b742738dc483c9f8920e5296c8883",
+    "originalIcoPreserved": true,
+    "compiledInputsMatch": true,
+    "liveFollowupAccepted": false
+  }
+]

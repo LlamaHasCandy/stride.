@@ -1,0 +1,18 @@
+/* Only origin/username/count metadata enters this panel. CSV bytes remain in Rust. */
+(()=>{'use strict';let root,token,key,returnFocus,bridge;function close(){if(root){root.remove();root=null;bridge?.send('overlay',{flag:false});returnFocus?.focus();}}
+function update(state,api){bridge=api;const job=state.passwordImport;if(!job){close();return;}const next=JSON.stringify(job);if(key===next)return;key=next;
+ if(!['reading','preview','importing','error','complete'].includes(job.stage)){close();return;}
+ if(!root){returnFocus=document.activeElement;root=document.createElement('div');root.className='overlay password-import-overlay';root.style.zIndex='24';document.body.append(root);api.send('overlay',{flag:true});}
+ const node=(tag,text)=>{const item=document.createElement(tag);if(text!==undefined)item.textContent=text;return item;};const panel=node('section');panel.className='dialog password-import-dialog';panel.setAttribute('role','dialog');panel.setAttribute('aria-modal','true');panel.setAttribute('aria-label','Import passwords');root.replaceChildren(panel);token=job.token||token;
+ const dismiss=()=>{if(job.stage==='reading'||job.stage==='preview'||job.stage==='importing')api.send('password_import_cancel',{value:token});close();api.send('overlay',{flag:false});};
+ panel.append(node('h2',job.stage==='preview'?'Review password import':job.stage==='complete'?(job.added?'Password import complete':'No new logins added'):job.stage==='error'?'Passwords were not imported':job.stage==='reading'?'Reading password export':'Importing passwords'));
+ if(job.stage==='preview'){
+  panel.append(node('p',`${job.total} supported logins · ${job.skipped} unsupported rows skipped. Existing website/username matches will be kept.`),node('p','Website, username, password and supported notes were mapped from the CSV headers. Passwords and notes are hidden in this preview. A verified encrypted backup is required before any insert.'));
+  const list=node('div');list.className='password-import-preview';for(const row of job.items||[]){const line=node('p');line.append(node('strong',row.site),node('span',' · '+(row.username||'No username')+(row.hasNotes?' · Notes included':'')));list.append(line);}panel.append(list,node('p','The original plaintext CSV remains on disk. Review these entries, then import or cancel.'));
+ }else if(job.stage==='complete')panel.append(node('p',`Added ${job.added} logins; ${job.duplicates} duplicates kept unchanged; ${job.skipped} rows skipped. The encrypted backup was verified. Your original CSV was left unchanged.`));
+ else if(job.stage==='error')panel.append(node('p',job.message||'The vault could not complete this import. Existing records were preserved.'));
+ else if(job.stage==='reading')panel.append(node('p','Preparing a review of your selected export. No passwords are being stored.'));else panel.append(node('p','Creating and verifying the encrypted backup, then storing the selected logins in one transaction. Cancelling rolls back an unfinished transaction.'));
+ const controls=node('div');controls.className='dialog-buttons';controls.append(api.btn(job.stage==='reading'||job.stage==='preview'||job.stage==='importing'?'Cancel':'Close',dismiss));if(job.stage==='preview')controls.append(api.btn('Import '+job.total+' logins',()=>api.send('password_import_approve',{value:token,flag:true}),'primary'));panel.append(controls);
+ root.onkeydown=e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();dismiss();}if(e.key==='Tab'){const buttons=[...panel.querySelectorAll('button')];e.preventDefault();const index=buttons.indexOf(document.activeElement);buttons[(index+(e.shiftKey?-1:1)+buttons.length)%buttons.length].focus();}};controls.lastChild.focus();
+}
+window.StridePasswordImport={update,close};})();

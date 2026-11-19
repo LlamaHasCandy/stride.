@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "scope": "Offline Chromium shell only, 30 tabs, five runs of 500 status publications; not WebView2 or browsing CPU/RAM",
+    "milliseconds": [
+      2853.10000000149,
+      3759.10000000149,
+      3173.39999999851,
+      3342,
+      3317.1999999955297
+    ],
+    "tabStripReplacements": 2500,
+    "preservedFirstTab": false,
+    "viewport": [
+      1264,
+      699
+    ],
+    "medianMilliseconds": 3317.1999999955297,
+    "shellSHA256": "5e37c6ed4aba48764eaad1c8a8be958fbc5a97c3e7726753adc5dfa2b7921d5f",
+    "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\shell-benchmark-baseline-6b460cc16b794443bb9d9a86c1c4b76d"
+  },
+  "current": {
+    "scope": "Offline Chromium shell only, 30 tabs, five runs of 500 status publications; not WebView2 or browsing CPU/RAM",
+    "milliseconds": [
+      459.70000000298023,
+      397.5,
+      515.7999999970198,
+      544.2999999970198,
+      448.6000000014901
+    ],
+    "tabStripReplacements": 0,
+    "preservedFirstTab": true,
+    "viewport": [
+      1264,
+      699
+    ],
+    "medianMilliseconds": 459.70000000298023,
+    "shellSHA256": "10eb796139d3b4d1fc3ddda9d80b3f5a11d316635c61be0b9654b56c39521ce1",
+    "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\shell-benchmark-current-3f56f92a79694e4f8b488878de53154d"
+  }
+}

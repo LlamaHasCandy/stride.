@@ -1,0 +1,8 @@
+{
+  "nativeTestedExecutableSha256": "92891ad86ad67dac6864804f05b2ed00a9aa3e3df4b07c6a6d1073ead67de007",
+  "changedCompiledInputs": [
+    "src\\lens-upload.js"
+  ],
+  "laterChangeVerification": "Provider route guard: 298 Chromium DOM checks; live-provider acceptance pending",
+  "notClaimingFinalNativeSuiteRerun": true
+}

@@ -1,0 +1,31 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261118120542
+Username: DESKTOP-U8L8FVO\CodexSandboxOffline
+RunAs User: DESKTOP-U8L8FVO\CodexSandboxOffline
+Configuration Name: 
+Machine: DESKTOP-U8L8FVO (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from pathlib import Path
+p=Path('scripts/test-release-acceptance.ps1');s=p.read_text(encoding='utf-8');old="    notRun=@($(if(-not $VerifyWindowsConsent){'Windows verification and vault-to-form fill'}),$(if($SkipUi){'Native UI and browser restart'}))|Where-Object{$_}";assert old in s;s=s.replace(old,"    notRun=@($(if($Checks -ne 'All'){'Password CSV import'}),$(if(-not $VerifyWindowsConsent -or $Checks -eq 'Extensions'){'Windows verification and vault-to-form fill'}),$(if($SkipUi -or $Checks -ne 'All'){'Native UI and browser restart'}))|Where-Object{$_}");p.write_text(s,encoding='utf-8')
+'@ | python
+$location=Get-Content -LiteralPath 'build-tools/acceptance-current.json' -Raw|ConvertFrom-Json;Start-Transcript -Path (Join-Path $location.evidence 'build-packages-lens-routes.txt')|Out-Null;try{& ([scriptblock]::Create([IO.File]::ReadAllText((Join-Path (Get-Location) 'scripts/build-windows.ps1')))) -ProjectDirectory (Get-Location).Path -OutputDirectory (Join-Path $location.evidence 'unreleased-packages-lens-routes') -Architectures x64,arm64 -Offline}finally{Stop-Transcript|Out-Null}
+Process ID: 20248
+PSVersion: 5.1.19041.3031
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3031
+BuildVersion: 10.0.19041.3031
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+Built and verified x64 at C:\Users\Newsy\Documents\AirFlight-Wry-Test\validation\overhaul-unreleased\acceptance-20261118-110332-75315e\unreleased-packages-lens-routes\x64
+
+Built and verified arm64 at C:\Users\Newsy\Documents\AirFlight-Wry-Test\validation\overhaul-unreleased\acceptance-20261118-110332-75315e\unreleased-packages-lens-routes\arm64
+**********************
+Windows PowerShell transcript end
+End time: 20261118120852
+**********************

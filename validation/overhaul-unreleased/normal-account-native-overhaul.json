@@ -1,0 +1,121 @@
+{
+    "passed":  false,
+    "authenticationPromptTested":  false,
+    "scope":  "Synthetic workspace fixtures only; no personal profiles opened. Native probes do not prove live Lens provider compatibility, full extension API compatibility, or Windows Hello consent.",
+    "binaries":  [
+                     {
+                         "path":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\x86_64-pc-windows-msvc\\debug\\stride-browser.exe",
+                         "sha256":  "8E67868C94BA0091F043FBBCC8EBCEDE758F4CDE14CA36AE52337E8D3283504A"
+                     },
+                     {
+                         "path":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\x86_64-pc-windows-msvc\\debug\\examples\\feature_probe.exe",
+                         "sha256":  "DAE55547A45C27B5F671F2B7EA0A80103E5841E1F03542A2EF23EFA4A9D14F20"
+                     },
+                     {
+                         "path":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\x86_64-pc-windows-msvc\\debug\\examples\\credential_probe.exe",
+                         "sha256":  "02843F1CF4DCDB6B8C74A2136A059D65A736DCB58028EEC48DF1BC159D16847C"
+                     }
+                 ],
+    "results":  [
+                    {
+                        "name":  "webview-apis",
+                        "passed":  false,
+                        "exitCode":  1,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\native-features-428f50740ceba1f60bb9f4a15d4f3054",
+                                       "captureMethod":  "CDP",
+                                       "checks":  {
+                                                      "capture":  true,
+                                                      "console":  true,
+                                                      "elements":  true,
+                                                      "extension_disable":  true,
+                                                      "extension_install":  true,
+                                                      "extension_present":  false,
+                                                      "extension_remove":  true,
+                                                      "extension_removed":  false,
+                                                      "live_events":  true,
+                                                      "performance":  true,
+                                                      "profile_isolation":  false
+                                                  },
+                                       "error":  "",
+                                       "failures":  {
+
+                                                    },
+                                       "passed":  false,
+                                       "scope":  "Native WebView2 API on synthetic about:blank documents and disposable unpacked extension, not a full browser UI or live website test"
+                                   }
+                    },
+                    {
+                        "name":  "credential-world",
+                        "passed":  true,
+                        "exitCode":  0,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\native-credentials-1ebbdfbd4bd45b253b173617bf15cbd1",
+                                       "authenticationPromptTested":  false,
+                                       "checks":  {
+                                                      "autofill_never_submitted_form":  true,
+                                                      "explicit_submission_captured_synthetic_only":  true,
+                                                      "isolated_agent_hidden_from_page":  true,
+                                                      "isolated_binding_hidden_from_page":  true,
+                                                      "mapped_fixture_is_secure_context":  true,
+                                                      "native_isolated_fill_acknowledged":  true,
+                                                      "old_session_refuses_different_origin":  true,
+                                                      "password_field_filled":  true,
+                                                      "secure_top_level_agent_ready":  true,
+                                                      "submitted_form_disappearance_observed":  true,
+                                                      "trusted_focus_metadata_has_no_password":  true,
+                                                      "username_field_filled":  true
+                                                  },
+                                       "errors":  [
+
+                                                  ],
+                                       "passed":  true,
+                                       "scope":  "Real WebView2/CDP isolated-world and local mapped HTTPS form test with synthetic credentials only. Does not test vault integration or Windows verification."
+                                   }
+                    },
+                    {
+                        "name":  "vault-storage",
+                        "passed":  true,
+                        "exitCode":  0,
+                        "report":  {
+                                       "authenticationPromptTested":  false,
+                                       "checks":  [
+                                                      "DPAPI-protected profile vault opened",
+                                                      "encrypted credential creation and retrieval",
+                                                      "synthetic plaintext absent from database bytes",
+                                                      "credential deletion",
+                                                      "same-account encrypted backup and restoration",
+                                                      "independent profile vault"
+                                                  ],
+                                       "dpapiError":  null,
+                                       "dpapiRoundtrip":  true,
+                                       "error":  null,
+                                       "helloAvailability":  0,
+                                       "helloAvailabilityError":  null,
+                                       "passed":  true,
+                                       "scope":  "Synthetic DPAPI-backed vault CRUD and backup/recovery; no personal passwords; no authentication prompt"
+                                   }
+                    },
+                    {
+                        "name":  "profile-cookies",
+                        "passed":  true,
+                        "exitCode":  0,
+                        "report":  {
+                                       "error":  "",
+                                       "independent_cookie_stores":  [
+                                                                         true,
+                                                                         true,
+                                                                         true
+                                                                     ],
+                                       "native_inprivate_flags_checked":  true,
+                                       "native_private_storage_cleanup_verified":  true,
+                                       "native_sidebar_views_verified":  3,
+                                       "owned_private_directory_cleanup":  true,
+                                       "passed":  true,
+                                       "private_runtime_created":  true,
+                                       "scope":  "Synthetic native CookieManager API, not website rendering or page storage"
+                                   }
+                    }
+                ],
+    "evidence":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\native-overhaul-8e0af5aed452436a8aa51e13ff1ead63"
+}

@@ -1,0 +1,32 @@
+{
+  "userRunComponentEvidenceAllPassed": true,
+  "finalBinaryEndToEndAccepted": false,
+  "authenticationPromptTested": false,
+  "components": [
+    {
+      "name": "credential-world",
+      "passed": true,
+      "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-native-overhaul.json",
+      "scope": "Real WebView2/CDP isolated-world and local mapped HTTPS form test with synthetic credentials only. Does not test vault integration or Windows verification."
+    },
+    {
+      "name": "vault-storage",
+      "passed": true,
+      "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-native-overhaul.json",
+      "scope": "Synthetic DPAPI-backed vault CRUD and backup/recovery; no personal passwords; no authentication prompt"
+    },
+    {
+      "name": "profile-cookies",
+      "passed": true,
+      "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-native-overhaul.json",
+      "scope": "Synthetic native CookieManager API, not website rendering or page storage"
+    },
+    {
+      "name": "webview-apis-corrected-probe",
+      "passed": true,
+      "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-feature-probe.json",
+      "scope": "Native WebView2 API on synthetic local HTML documents and disposable unpacked extension, not a full browser UI or live website test"
+    }
+  ],
+  "note": "Original aggregate report remains false because its extension-count assertions were wrong; corrected native ID-based evidence is a separate run, not a rewritten aggregate result."
+}

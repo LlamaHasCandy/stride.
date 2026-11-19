@@ -1,0 +1,30 @@
+﻿{
+    "Passed":  true,
+    "Checks":  [
+                   "native launch selects canonical Stride root",
+                   "native launch reports Stride application identity",
+                   "native launch selects canonical Stride root",
+                   "native launch reports Stride application identity",
+                   "fresh/repeated launch does not create AirFlight",
+                   "fresh/repeated launch does not create AirFlight Browser",
+                   "fresh/repeated launch does not create AirFlight-Wry-Test",
+                   "retired explicit override is rejected",
+                   "native launch selects canonical Stride root",
+                   "native launch reports Stride application identity",
+                   "native launch selects canonical Stride root",
+                   "native launch reports Stride application identity",
+                   "legacy profile content is preserved in canonical root",
+                   "legacy source remains intact for recovery",
+                   "protected-key bytes are copied unchanged without decryption",
+                   "native launch selects canonical Stride root",
+                   "native launch reports Stride application identity",
+                   "native launch selects canonical Stride root",
+                   "native launch reports Stride application identity",
+                   "repeated migration imports once and preserves current selection",
+                   "existing WebView2 store is not overwritten",
+                   "legacy WebView2 profile is recovered independently",
+                   "CEF storage is preserved separately from WebView2"
+               ],
+    "Fixtures":  "C:\\users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\identity-native-43ef10b8bc9c4153a19f44331148da75",
+    "Executable":  "C:\\users\\Newsy\\Documents\\AirFlight-Wry-Test\\dist\\0.6.1\\x64\\Stride.exe"
+}

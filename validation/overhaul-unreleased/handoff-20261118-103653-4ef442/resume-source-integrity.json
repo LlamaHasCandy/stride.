@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "verifiedCheckpoint": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\overhaul-recovery-20261118-102025-a9028a9c",
+  "applicationChangesDuringResume": [
+    "src/customization.css",
+    "src/newtab.js"
+  ],
+  "changeReason": "Regression-confirmed duplicate preview dimming and dimmed solid-background foreground contrast; before/after evidence retained.",
+  "otherApplicationInputsUnchanged": true
+}

@@ -1,0 +1,38 @@
+{
+  "passed": true,
+  "sourceICO": "stride.ico",
+  "sourceICOsha256": "7947186cd197cc44c6045c4c7dac8ec96ff9882d3c72ae9c100bb6278ec9ceec",
+  "binaries": [
+    {
+      "target": "x86_64-pc-windows-msvc",
+      "path": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\x86_64-pc-windows-msvc\\release\\stride-browser.exe",
+      "machine": "0x8664",
+      "sha256": "e098f243bdd676b7fb496b7a3223de995bfc49d022f156ba87207c40c3600baf",
+      "bytes": 5284352,
+      "iconFramesMatchOriginal": true,
+      "frames": [
+        {
+          "width": 48,
+          "height": 48,
+          "bits": 32
+        }
+      ]
+    },
+    {
+      "target": "aarch64-pc-windows-msvc",
+      "path": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\aarch64-pc-windows-msvc\\release\\stride-browser.exe",
+      "machine": "0xaa64",
+      "sha256": "f2ec766dbfbcd9e87771447ec7cdf81179ddcc141c78b7c49ef77fff3be8bf24",
+      "bytes": 4785664,
+      "iconFramesMatchOriginal": true,
+      "frames": [
+        {
+          "width": 48,
+          "height": 48,
+          "bits": 32
+        }
+      ]
+    }
+  ],
+  "scope": "Static PE architecture/icon resource verification; neither binary was launched. Icon artwork was not changed."
+}

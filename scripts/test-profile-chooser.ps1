@@ -1,0 +1,13 @@
+param([string]$ProjectDirectory=(Join-Path $PSScriptRoot '..'),[int]$WindowWidth=780)
+$ErrorActionPreference='Stop';$project=[IO.Path]::GetFullPath($ProjectDirectory);$root=Join-Path $project ('build-tools\profile-chooser-preview-'+$WindowWidth);New-Item -ItemType Directory -Force -Path $root|Out-Null
+$catalog=@{selected='default';show_picker=$true;profiles=@(@{id='default';name='Personal';icon='orbit'},@{id='bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb';name='Work';icon='leaf'},@{id='cccccccccccccccccccccccccccccccc';name='<img src=x onerror=alert(1)>';icon='star'})}|ConvertTo-Json -Depth 7 -Compress
+$script='window.CHOOSER_STATE='+$catalog.Replace('<','\u003c').Replace('>','\u003e')+';window.__chooserMessages=[];window.chrome={webview:{postMessage:raw=>window.__chooserMessages.push(JSON.parse(raw))}};'+[IO.File]::ReadAllText((Join-Path $project 'src\icons.js'))+[Environment]::NewLine+[IO.File]::ReadAllText((Join-Path $project 'src\profile-chooser.js'))+[IO.File]::ReadAllText((Join-Path $project 'scripts\chooser-ui-test.js'))
+$path=Join-Path $root 'chooser.html';[IO.File]::WriteAllText($path,[IO.File]::ReadAllText((Join-Path $project 'src\profile-chooser.html')).Replace('/*CHOOSER_SCRIPT*/',$script),[Text.UTF8Encoding]::new($false))
+$chrome='C:\Program Files\Google\Chrome\Application\chrome.exe';$args=@('--headless','--disable-gpu','--in-process-gpu','--no-sandbox','--hide-scrollbars',('--window-size='+$WindowWidth+',650'),'--virtual-time-budget=5000','--host-resolver-rules="MAP * 127.0.0.1"',('--user-data-dir="'+(Join-Path $root ('chrome-'+[guid]::NewGuid().ToString('N')))+'"'),'--dump-dom',('--screenshot="'+(Join-Path $root 'chooser.png')+'"'),('"file:///'+$path.Replace('\','/')+'"'))
+$process=Start-Process -FilePath $chrome -ArgumentList $args -WindowStyle Hidden -PassThru -RedirectStandardOutput (Join-Path $root 'dom.html') -RedirectStandardError (Join-Path $root 'chromium.log');if(-not $process.WaitForExit(30000)){$process.Kill();throw 'Chooser test timed out.'}
+$match=$null
+for($attempt=0;$attempt -lt 40;$attempt++){
+ try{$stream=[IO.File]::Open((Join-Path $root 'dom.html'),[IO.FileMode]::Open,[IO.FileAccess]::Read,[IO.FileShare]::ReadWrite);$reader=[IO.StreamReader]::new($stream);try{$dom=$reader.ReadToEnd()}finally{$reader.Dispose()};$match=[regex]::Match($dom,'<pre id="testResult"[^>]*>(.*?)</pre>',[Text.RegularExpressions.RegexOptions]::Singleline);if($match.Success){break}}catch [IO.IOException]{}
+ Start-Sleep -Milliseconds 100
+}
+if(-not $match.Success){throw 'No chooser result.'};$result=[Net.WebUtility]::HtmlDecode($match.Groups[1].Value);[IO.File]::WriteAllText((Join-Path $root 'result.json'),$result);$result;if(-not($result|ConvertFrom-Json).passed){throw 'Chooser test failed.'}

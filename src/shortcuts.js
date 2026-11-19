@@ -1,0 +1,2 @@
+// Browser shortcuts are handled by native accelerator events, not page IPC.
+(()=>{if(window.__airflightLocationObserver)return;window.__airflightLocationObserver=true;const notify=()=>(window.chrome?.webview||window.ipc).postMessage(JSON.stringify({type:'action',name:'location'}));for(const method of ['pushState','replaceState']){const original=history[method];history[method]=function(...args){const result=original.apply(this,args);notify();return result;}}addEventListener('popstate',notify);addEventListener('hashchange',notify);})();

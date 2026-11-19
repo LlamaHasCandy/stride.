@@ -1,0 +1,42 @@
+[
+  {
+    "path": "assets/stride-icon.js",
+    "sha256": "ef765fb8973e5af239a220c93e3b35131fb98aaa268dee7ece812bf34f70ad4c",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "assets/stride-icon.rgba",
+    "sha256": "735111f294329e90d57ec0068c272f34729cfecba0aa7b358635630c64f7134d",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "assets/stride.manifest",
+    "sha256": "ac8b73ed5a40fdfa03984cf3e10df832be383f81857ca69818c03f7a4d5f1a86",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "Cargo.toml",
+    "sha256": "cf3c00d3bbf7401e16c70b86de2756807917fd2bb4e7cb6ad5a7007663a6265e",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "Cargo.lock",
+    "sha256": "5cd5eb5077929a26e889348f7abfcc244b1dcdd3d07ad49873a73d5bcf6203c1",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "build.rs",
+    "sha256": "30eb302d9d28647b11f35deeb3b3b4f6cbe889b828a494b0efa0f6129d719f36",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "stride.ico",
+    "sha256": "7947186cd197cc44c6045c4c7dac8ec96ff9882d3c72ae9c100bb6278ec9ceec",
+    "unchangedFromOriginalBaseline": true
+  },
+  {
+    "path": "wfwefewfwef V2.png",
+    "sha256": "fdbc2f5f9f592e51e0e55e9060bb080418ece56aa3aa01110efb12c84c063952",
+    "unchangedFromOriginalBaseline": true
+  }
+]

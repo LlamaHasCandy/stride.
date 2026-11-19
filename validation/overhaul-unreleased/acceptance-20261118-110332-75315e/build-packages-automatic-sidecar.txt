@@ -1,0 +1,47 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261118130115
+Username: DESKTOP-U8L8FVO\CodexSandboxOffline
+RunAs User: DESKTOP-U8L8FVO\CodexSandboxOffline
+Configuration Name: 
+Machine: DESKTOP-U8L8FVO (Microsoft Windows NT 10.0.19044.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -Command try { [Console]::OutputEncoding=[System.Text.Encoding]::UTF8 } catch {}
+@'
+from pathlib import Path
+p=Path('src/ui-self-test.js');s=p.read_text(encoding='utf-8');s=s.replace("const beforeAutoCapture=api.state.tabs.length;send('lens_capture');", "const beforeAutoCapture=api.state.tabs.length,beforeAutoViews=api.state.nativeViews;send('lens_capture');",1);s=s.replace("assert(api.state.tabs.length===beforeAutoCapture,'reviewed automatic capture opens no provider or upload');", "assert(api.state.tabs.length===beforeAutoCapture&&api.state.nativeViews===beforeAutoViews&&!api.state.lensResult?.target,'reviewed automatic capture opens no provider or upload');",1);p.write_text(s,encoding='utf-8')
+import json,shutil
+root=Path.cwd();run=json.loads((root/'build-tools/acceptance-current.json').read_text());evidence=Path(run['evidence']);dest=evidence/'google-manual-first';dest.mkdir();shutil.copy2(root/'stride-acceptance-916670134c874b6394bd7ab3bfd38ee3.json',dest/'report.json')
+entry='''
+
+### Live website feedback and automatic capture - 2026-11-18
+User-observed Google Lens report: first new-tab image search succeeded; website capture/upload and repeat remained unsuccessful/unverified, and the user saw the provider tab. Original report is preserved in google-manual-first/report.json. Do not treat this as a full live-provider pass. The same report requested automatic screenshot capture in Settings.
+
+Created a 139-file verified checkpoint at build-tools/lens-followup-recovery-20261118-124503-4b3dd1 before follow-up changes. Implemented transient owned sidecar pages in the existing Browser model: desktop Lens results are excluded from both user tab layouts, numbered/next-tab navigation, session restoration and recently closed entries, and close with their owner. Normal/narrow provider tabs remain available. Existing saved user tabs are preserved. Added stale native-page cleanup to release closed sidecars.
+
+Added an opt-in visible-page automatic capture mode to existing Lens settings. Region selection remains the default, and Review before sending still requires explicit Search. With automatic capture and review off, the user's Lens click sends only the visible browser page to the configured provider. No desktop or background capture. Updated review guidance and toolbar labels. Main-document DOMContentLoaded now allows capture without waiting for slow page resources; navigation IDs continue to reject stale documents. Opt-in local Lens diagnostics record stage/IDs/geometry only, never images, credentials, cookies or request tokens. Improved provider failure messages.
+
+Rust after these additions: 95 tests, 94 passed, one known managed DPAPI failure, zero filtered. New sidecar lifecycle/session and capture-preference/document-readiness tests passed. Chromium DOM: 304 passed at 1280 including explicit automatic-capture settings and preservation of review. Native tests and live website/repeat validation for this follow-up remain pending. test-lens.cmd now runs the native UI/restart tests plus a signed-out manual Google Lens test on a fresh profile configured for automatic capture; reports go to the project root. Version remains 0.6.1; prior packages are preserved.
+'''
+for name in ['OVERHAUL-STATUS.md','IMPLEMENTATION.md','VALIDATION.md']:
+ with (root/name).open('ab') as f:f.write(entry.encode('utf-8'))
+'@ | python
+$issues=@();Get-ChildItem -LiteralPath scripts -Filter '*.ps1'|ForEach-Object{$errors=$null;$tokens=$null;[Management.Automation.Language.Parser]::ParseFile($_.FullName,[ref]$tokens,[ref]$errors)|Out-Null;foreach($e in $errors){$issues+=[pscustomobject]@{file=$_.Name;message=$e.Message}}};[pscustomobject]@{scripts=@(Get-ChildItem -LiteralPath scripts -Filter '*.ps1').Count;errors=$issues}|ConvertTo-Json -Depth 4
+$location=Get-Content -LiteralPath 'build-tools/acceptance-current.json' -Raw|ConvertFrom-Json;Start-Transcript -Path (Join-Path $location.evidence 'build-packages-automatic-sidecar.txt')|Out-Null;try{& ([scriptblock]::Create([IO.File]::ReadAllText((Join-Path (Get-Location) 'scripts/build-windows.ps1')))) -ProjectDirectory (Get-Location).Path -OutputDirectory (Join-Path $location.evidence 'unreleased-packages-automatic-sidecar') -Architectures x64,arm64 -Offline}finally{Stop-Transcript|Out-Null}
+Process ID: 18348
+PSVersion: 5.1.19041.3031
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.3031
+BuildVersion: 10.0.19041.3031
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+
+Built and verified x64 at C:\Users\Newsy\Documents\AirFlight-Wry-Test\validation\overhaul-unreleased\acceptance-20261118-110332-75315e\unreleased-packages-automatic-sidecar\x64
+
+Built and verified arm64 at C:\Users\Newsy\Documents\AirFlight-Wry-Test\validation\overhaul-unreleased\acceptance-20261118-110332-75315e\unreleased-packages-automatic-sidecar\arm64
+**********************
+Windows PowerShell transcript end
+End time: 20261118130356
+**********************

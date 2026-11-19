@@ -1,0 +1,132 @@
+{
+  "application": "Stride",
+  "version": "0.6.1",
+  "unreleased": true,
+  "releaseCandidateAccepted": false,
+  "architectureBuilds": [
+    {
+      "target": "x86_64-pc-windows-msvc",
+      "path": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\x86_64-pc-windows-msvc\\release\\stride-browser.exe",
+      "machine": "0x8664",
+      "sha256": "4c566666881f8dde959ac97fce586ad37338106631379220b50f5ed38849566b",
+      "bytes": 5293056,
+      "iconFramesMatchOriginal": true,
+      "frames": [
+        {
+          "width": 48,
+          "height": 48,
+          "bits": 32
+        }
+      ],
+      "handoffPath": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\handoff-20261118-103653-4ef442\\binaries\\x64\\Stride.exe"
+    },
+    {
+      "target": "aarch64-pc-windows-msvc",
+      "path": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\target\\aarch64-pc-windows-msvc\\release\\stride-browser.exe",
+      "machine": "0xaa64",
+      "sha256": "af96c18f0ac8857537796869c79d5117fa245be166e9f70db07ca396241359e6",
+      "bytes": 4794368,
+      "iconFramesMatchOriginal": true,
+      "frames": [
+        {
+          "width": 48,
+          "height": 48,
+          "bits": 32
+        }
+      ],
+      "handoffPath": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\handoff-20261118-103653-4ef442\\binaries\\arm64\\Stride.exe"
+    }
+  ],
+  "sourceIconUnchanged": "7947186cd197cc44c6045c4c7dac8ec96ff9882d3c72ae9c100bb6278ec9ceec",
+  "testEvidence": {
+    "rust": {
+      "run": 90,
+      "passed": 89,
+      "failed": 1,
+      "filtered": 0,
+      "knownFailure": "profile::tests::encrypted_credential_roundtrip ? Windows error 2 in managed token; successful normal-account component evidence retained separately"
+    },
+    "uiRuns": [
+      {
+        "requestedWindow": "1280x850",
+        "checks": 287,
+        "passed": true,
+        "actualViewport": {
+          "width": 1264,
+          "height": 699,
+          "deviceScale": 1
+        },
+        "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-1280-handoff-20261118-103653-4ef442"
+      },
+      {
+        "requestedWindow": "640x450",
+        "checks": 287,
+        "passed": true,
+        "actualViewport": {
+          "width": 624,
+          "height": 299,
+          "deviceScale": 1
+        },
+        "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-640-450-handoff-20261118-103653-4ef442"
+      },
+      {
+        "requestedWindow": "900x850",
+        "checks": 287,
+        "passed": true,
+        "actualViewport": {
+          "width": 884,
+          "height": 699,
+          "deviceScale": 1
+        },
+        "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-900-handoff-20261118-103653-4ef442"
+      },
+      {
+        "requestedWindow": "1920x1080",
+        "checks": 287,
+        "passed": true,
+        "actualViewport": {
+          "width": 1904,
+          "height": 929,
+          "deviceScale": 1
+        },
+        "artifacts": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\stride-ui-preview-1920-1080-handoff-20261118-103653-4ef442"
+      }
+    ],
+    "native": {
+      "userRunComponentEvidenceAllPassed": true,
+      "finalBinaryEndToEndAccepted": false,
+      "authenticationPromptTested": false,
+      "components": [
+        {
+          "name": "credential-world",
+          "passed": true,
+          "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-native-overhaul.json",
+          "scope": "Real WebView2/CDP isolated-world and local mapped HTTPS form test with synthetic credentials only. Does not test vault integration or Windows verification."
+        },
+        {
+          "name": "vault-storage",
+          "passed": true,
+          "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-native-overhaul.json",
+          "scope": "Synthetic DPAPI-backed vault CRUD and backup/recovery; no personal passwords; no authentication prompt"
+        },
+        {
+          "name": "profile-cookies",
+          "passed": true,
+          "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-native-overhaul.json",
+          "scope": "Synthetic native CookieManager API, not website rendering or page storage"
+        },
+        {
+          "name": "webview-apis-corrected-probe",
+          "passed": true,
+          "evidence": "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\normal-account-feature-probe.json",
+          "scope": "Native WebView2 API on synthetic local HTML documents and disposable unpacked extension, not a full browser UI or live website test"
+        }
+      ],
+      "note": "Original aggregate report remains false because its extension-count assertions were wrong; corrected native ID-based evidence is a separate run, not a rewritten aggregate result."
+    }
+  },
+  "originalReleasesPreserved": true,
+  "personalProfilesReset": false,
+  "published": false,
+  "commitsCreated": false
+}

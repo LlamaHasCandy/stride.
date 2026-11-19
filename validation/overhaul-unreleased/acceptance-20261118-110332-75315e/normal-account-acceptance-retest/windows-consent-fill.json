@@ -1,0 +1,26 @@
+{
+    "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\credential-acceptance-5fa8b487d9564dfe92b8c926110418b0",
+    "authenticationPromptTested":  true,
+    "checks":  {
+                   "autofill_did_not_submit":  true,
+                   "denied_verification_leaves_form_empty":  true,
+                   "explicit_submission_captured_expected_synthetic_only":  true,
+                   "filled_session_rejects_different_origin":  true,
+                   "first_verification_withheld_password":  true,
+                   "focus_notice_contains_no_password":  true,
+                   "isolated_agent_hidden_from_page":  true,
+                   "isolated_world_acknowledged_verified_fill":  true,
+                   "production_worker_saved_profile_credential":  true,
+                   "saved_credential_survives_worker_restart":  true,
+                   "second_verification_released_expected_synthetic_only":  true,
+                   "submitted_capture_saved_by_production_worker":  true,
+                   "submitted_form_disappearance_observed":  true,
+                   "verified_password_filled":  true,
+                   "verified_username_filled":  true
+               },
+    "errors":  [
+
+               ],
+    "passed":  true,
+    "scope":  "Interactive production vault worker and actual Windows verification (first denied, second approved), isolated-world HTTPS fill and submission capture, synthetic data only. Does not test the complete browser save/account-selection UI or arbitrary live login forms."
+}

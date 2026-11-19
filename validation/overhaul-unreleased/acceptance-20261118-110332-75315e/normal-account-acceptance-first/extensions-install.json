@@ -1,0 +1,19 @@
+{
+    "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\extension-acceptance-f082da5ac0574bcf85c8c4ea468a7a9d",
+    "checks":  {
+                   "content_script_executed":  true,
+                   "extension_options_executes_in_own_origin":  true,
+                   "native_mv3_installation":  true,
+                   "private_content_script_absent":  true,
+                   "profile_b_content_script_absent":  true,
+                   "profile_b_does_not_enumerate_profile_a_extension":  true,
+                   "service_worker_message_roundtrip":  true,
+                   "storage_local_roundtrip":  true
+               },
+    "errors":  [
+
+               ],
+    "passed":  true,
+    "phase":  "install",
+    "scope":  "Real WebView2 MV3 installation, scoped content script, runtime messaging, background worker, local storage and options page. Synthetic local HTTPS only; no browser-action UI or Chrome Web Store compatibility claim."
+}

@@ -1,0 +1,6 @@
+[9448:8096:1118/125805.536:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: The system cannot find the file specified. (0x2)
+[9448:19648:1118/125805.573:ERROR:chrome\installer\util\google_update_settings_win.cc:270] Failed opening key Software\Google\Update\ClientStateMedium\{8A69D345-D564-463c-AFF1-A69D9E530F96} to set usagestats; result: 5
+[9448:9596:1118/125805.653:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[9448:12996:1118/125805.658:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[9448:4180:1118/125807.522:ERROR:services\device\public\cpp\geolocation\system_geolocation_source_win.cc:251] Failed to get location access status: The parameter is incorrect. (0x80070057)
+220816 bytes written to file C:\Users\Newsy\Documents\AirFlight-Wry-Test\build-tools\stride-ui-preview-1280-lens-auto-and-sidecar\new-tab.png

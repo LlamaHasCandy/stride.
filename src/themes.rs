@@ -1,0 +1,20 @@
+//! Profile-owned UI palettes. Wallpaper and accent preferences are independent.
+use serde::{Deserialize,Serialize};
+#[derive(Clone,Serialize,Deserialize)]pub struct Palette{pub background:String,pub surface:String,pub chrome:String,pub sidebar:String,pub text:String,pub muted:String,pub border:String,pub hover:String}
+#[derive(Clone,Serialize,Deserialize)]pub struct Theme{pub id:String,pub name:String,pub colors:Palette}
+#[derive(Clone,Serialize,Deserialize)]#[serde(default)]pub struct Settings{pub selected:String,pub custom:Vec<Theme>}
+impl Default for Settings{fn default()->Self{Self{selected:"system".into(),custom:Vec::new()}}}
+pub fn presets()->&'static Vec<Theme>{static THEMES:std::sync::OnceLock<Vec<Theme>>=std::sync::OnceLock::new();THEMES.get_or_init(||serde_json::from_str(include_str!("themes.json")).expect("checked built-in palettes"))}
+pub fn startup(settings:&Settings,appearance:&str)->String{let mut style=String::new();if let Some(theme)=settings.selected().filter(|theme|theme.colors.validate().is_ok()){let c=&theme.colors;for(key,value)in[("bg",&c.background),("surface",&c.surface),("chrome",&c.chrome),("sidebar",&c.sidebar),("text",&c.text),("muted",&c.muted),("line",&c.border),("hover",&c.hover)]{style.push_str(&format!("--{key}:{value};"));}}let appearance=if matches!(appearance,"system"|"light"|"dark"){appearance}else{"system"};format!("<html data-theme=\"{appearance}\" style=\"{style}\">")}
+fn luminance(color:&str)->Option<f64>{if color.len()!=7||!color.starts_with('#'){return None;}let rgb=u32::from_str_radix(&color[1..],16).ok()?;let linear=|n:u32|{let n=n as f64/255.;if n<=0.04045{n/12.92}else{((n+0.055)/1.055).powf(2.4)}};Some(0.2126*linear(rgb>>16)+0.7152*linear((rgb>>8)&255)+0.0722*linear(rgb&255))}
+pub fn contrast(a:&str,b:&str)->Option<f64>{let a=luminance(a)?;let b=luminance(b)?;Some((a.max(b)+0.05)/(a.min(b)+0.05))}
+impl Palette{pub fn validate(&self)->Result<(),String>{for color in[&self.background,&self.surface,&self.chrome,&self.sidebar,&self.text,&self.muted,&self.border,&self.hover]{luminance(color).ok_or("Use six-digit hexadecimal interface colors.")?;}for surface in[&self.background,&self.surface,&self.chrome,&self.sidebar,&self.hover]{for text in[&self.text,&self.muted]{if contrast(surface,text).unwrap_or(0.)<4.5{return Err("Text and secondary text need at least 4.5:1 contrast against each interface surface.".into());}}}Ok(())}pub fn dark(&self)->bool{luminance(&self.background).unwrap_or(0.)<0.3}}
+impl Settings{
+ pub fn selected(&self)->Option<&Theme>{self.custom.iter().chain(presets()).find(|theme|theme.id==self.selected)}
+ pub fn mode<'a>(&self,fallback:&'a str)->&'a str{self.selected().map(|theme|if theme.colors.dark(){"dark"}else{"light"}).unwrap_or(fallback)}
+ pub fn validate(&self)->Result<(),String>{if self.custom.len()>24{return Err("Keep up to 24 custom themes per profile.".into());}let mut ids=std::collections::HashSet::new();for theme in &self.custom{if !theme.id.starts_with("custom-")||theme.id.len()>80||!theme.id.bytes().all(|c|c.is_ascii_alphanumeric()||c==b'-')||!ids.insert(&theme.id)||theme.name.trim().is_empty()||theme.name.chars().count()>64{return Err("Choose a unique theme name and valid identifier.".into());}theme.colors.validate()?;}if self.selected!="system"&&self.selected().is_none(){return Err("Select an existing theme.".into());}Ok(())}
+}
+#[cfg(test)]mod tests{use super::*;
+ #[test]fn built_in_palettes_have_readable_text(){for theme in presets(){assert!(theme.colors.validate().is_ok(),"{}",theme.name);}}
+ #[test]fn custom_themes_roundtrip_and_reject_low_contrast_or_css_injection(){let mut theme=presets()[0].clone();theme.id="custom-synthetic".into();let mut settings=Settings{selected:theme.id.clone(),custom:vec![theme]};settings.validate().unwrap();let encoded=serde_json::to_string(&settings).unwrap();let saved:Settings=serde_json::from_str(&encoded).unwrap();saved.validate().unwrap();assert_eq!(saved.mode("system"),"dark");settings.custom[0].colors.text="#172130".into();assert!(settings.validate().is_err());settings.custom[0].colors.text="red;display:none".into();assert!(settings.validate().is_err());}
+}

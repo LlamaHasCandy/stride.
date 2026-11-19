@@ -1,0 +1,24 @@
+[
+  {
+    "architecture": "x64",
+    "version": "0.6.1",
+    "machine": "0x8664",
+    "archive": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages\\Stride-0.6.1-windows-x64.zip",
+    "archiveSha256": "471f148e89b548d84475874db621b96ac89d40837a67e9062e95748df3665204",
+    "executableSha256": "8ef56fe1c10edebbafbe51172033e5ca5b1bc6c803d506bf347523e736fe9b54",
+    "zipIntegrity": true,
+    "preservesApplicationIcon": true,
+    "releaseAccepted": false
+  },
+  {
+    "architecture": "arm64",
+    "version": "0.6.1",
+    "machine": "0xAA64",
+    "archive": "validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages\\Stride-0.6.1-windows-arm64.zip",
+    "archiveSha256": "2f58a079ee961c2623f2d77e6f23603a5d38d8893444c90b39888665ba3c75a1",
+    "executableSha256": "177531b9f88852f91eaa9caa7238712df1e22f3b6e9735770e5afcb3b272a66e",
+    "zipIntegrity": true,
+    "preservesApplicationIcon": true,
+    "releaseAccepted": false
+  }
+]

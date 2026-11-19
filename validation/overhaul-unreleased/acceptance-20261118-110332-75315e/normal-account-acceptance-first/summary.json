@@ -1,0 +1,244 @@
+{
+    "passed":  false,
+    "applicationVersion":  "0.6.1",
+    "sourceExecutable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\validation\\overhaul-unreleased\\acceptance-20261118-110332-75315e\\unreleased-packages-lens-order\\x64\\Stride.exe",
+    "windowsConsentRequested":  true,
+    "notRun":  {
+
+               },
+    "scope":  "Synthetic workspace data only. No personal profiles opened. Live Lens providers, native file-picker interaction, full browser password prompt UI and physical ARM64 execution require separate acceptance. Skipped checks are not accepted.",
+    "results":  [
+                    {
+                        "name":  "password-import",
+                        "passed":  true,
+                        "timedOut":  false,
+                        "exitCode":  0,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-3e8917e371db4cd5bbe9eb5f7d08e675\\binaries\\Stride.exe",
+                        "sha256":  "92891AD86AD67DAC6864804F05B2ED00A9AA3E3DF4B07C6A6D1073EAD67DE007",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\import-acceptance-fe078bc833ad4f79ac4512fb6f08c0f2",
+                                       "authenticationPromptTested":  false,
+                                       "checks":  [
+                                                      "metadata-only review before storage creation",
+                                                      "cancel review creates no database",
+                                                      "transactional CSV import with exact added/duplicate/skipped counts",
+                                                      "verified encrypted pre-import backup exists",
+                                                      "duplicate-only import preserves existing record",
+                                                      "empty/malformed/ambiguous CSV rejected without changing data",
+                                                      "unapproved CSV token cannot commit",
+                                                      "worker restart and captured password update preserve imported notes/folder",
+                                                      "independent profile vault remains empty",
+                                                      "password and notes plaintext absent from database bytes",
+                                                      "original selected CSV remains unchanged"
+                                                  ],
+                                       "error":  null,
+                                       "passed":  true,
+                                       "scope":  "Real production CSV parser, vault worker and DPAPI-backed storage using synthetic exports only. Does not test native file-picker interaction, onboarding UI or Windows Hello."
+                                   }
+                    },
+                    {
+                        "name":  "extensions-install",
+                        "passed":  true,
+                        "timedOut":  false,
+                        "exitCode":  0,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-3e8917e371db4cd5bbe9eb5f7d08e675\\binaries\\extension_acceptance.exe",
+                        "sha256":  "DC7385D18C31F733DB62509779847F431FAA885E878F02E2F34C0215A35B7A6F",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\extension-acceptance-f082da5ac0574bcf85c8c4ea468a7a9d",
+                                       "checks":  {
+                                                      "content_script_executed":  true,
+                                                      "extension_options_executes_in_own_origin":  true,
+                                                      "native_mv3_installation":  true,
+                                                      "private_content_script_absent":  true,
+                                                      "profile_b_content_script_absent":  true,
+                                                      "profile_b_does_not_enumerate_profile_a_extension":  true,
+                                                      "service_worker_message_roundtrip":  true,
+                                                      "storage_local_roundtrip":  true
+                                                  },
+                                       "errors":  [
+
+                                                  ],
+                                       "passed":  true,
+                                       "phase":  "install",
+                                       "scope":  "Real WebView2 MV3 installation, scoped content script, runtime messaging, background worker, local storage and options page. Synthetic local HTTPS only; no browser-action UI or Chrome Web Store compatibility claim."
+                                   }
+                    },
+                    {
+                        "name":  "extensions-restart",
+                        "passed":  false,
+                        "timedOut":  false,
+                        "exitCode":  1,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-3e8917e371db4cd5bbe9eb5f7d08e675\\binaries\\extension_acceptance.exe",
+                        "sha256":  "DC7385D18C31F733DB62509779847F431FAA885E878F02E2F34C0215A35B7A6F",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\extension-acceptance-f082da5ac0574bcf85c8c4ea468a7a9d",
+                                       "checks":  {
+                                                      "content_script_executed":  true,
+                                                      "extension_options_executes_in_own_origin":  true,
+                                                      "installation_persisted_after_process_restart":  true,
+                                                      "private_content_script_absent":  true,
+                                                      "profile_b_content_script_absent":  true,
+                                                      "profile_b_does_not_enumerate_profile_a_extension":  true,
+                                                      "service_worker_message_roundtrip":  true,
+                                                      "storage_local_roundtrip":  true,
+                                                      "storage_survived_process_restart":  true
+                                                  },
+                                       "errors":  [
+                                                      "Local native fixture failed to render (status 9)"
+                                                  ],
+                                       "passed":  false,
+                                       "phase":  "restart",
+                                       "scope":  "Real WebView2 MV3 installation, scoped content script, runtime messaging, background worker, local storage and options page. Synthetic local HTTPS only; no browser-action UI or Chrome Web Store compatibility claim."
+                                   }
+                    },
+                    {
+                        "name":  "native-ui-restart",
+                        "passed":  true,
+                        "report":  {
+                                       "Private":  false,
+                                       "Result":  {
+                                                      "passed":  true,
+                                                      "phase":  "initial",
+                                                      "checks":  [
+                                                                     "initial native state",
+                                                                     "first-run wizard completed",
+                                                                     "internal tab uses no content WebView",
+                                                                     "native maximize and caption state",
+                                                                     "native restore and caption state",
+                                                                     "multiple rendered new tabs 1",
+                                                                     "new tab hides internal address 1",
+                                                                     "multiple rendered new tabs 2",
+                                                                     "new tab hides internal address 2",
+                                                                     "multiple rendered new tabs 3",
+                                                                     "new tab hides internal address 3",
+                                                                     "pin tab",
+                                                                     "close tab",
+                                                                     "restore pinned tab",
+                                                                     "vertical sidebar",
+                                                                     "collapsed icon rail",
+                                                                     "horizontal layout without duplicate vertical tabs",
+                                                                     "new-tab search engine google",
+                                                                     "new-tab search engine duckduckgo",
+                                                                     "new-tab search engine bing",
+                                                                     "add favorite",
+                                                                     "edit favorite",
+                                                                     "second favorite",
+                                                                     "reorder favorite",
+                                                                     "remove favorite",
+                                                                     "apply solid background",
+                                                                     "file upload decodes and previews",
+                                                                     "image upload saved by native host",
+                                                                     "profile-owned image served by WebView2",
+                                                                     "native theme applies midnight",
+                                                                     "theme preserves uploaded wallpaper midnight",
+                                                                     "native theme applies frost",
+                                                                     "theme preserves uploaded wallpaper frost",
+                                                                     "native theme applies ocean",
+                                                                     "theme preserves uploaded wallpaper ocean",
+                                                                     "native theme applies orchid",
+                                                                     "theme preserves uploaded wallpaper orchid",
+                                                                     "native theme applies graphite",
+                                                                     "theme preserves uploaded wallpaper graphite",
+                                                                     "save custom profile theme",
+                                                                     "customization Cancel preserves committed image",
+                                                                     "native Lens capture 1",
+                                                                     "fresh capture token belongs to active tab 1",
+                                                                     "native screenshot decodes 1",
+                                                                     "native screenshot matches website crop aspect ratio 1",
+                                                                     "cancel native Lens selection 1",
+                                                                     "capture/cancel never opens a provider or duplicate tab 1",
+                                                                     "native Lens capture 2",
+                                                                     "fresh capture token belongs to active tab 2",
+                                                                     "native screenshot decodes 2",
+                                                                     "native screenshot matches website crop aspect ratio 2",
+                                                                     "cancel native Lens selection 2",
+                                                                     "capture/cancel never opens a provider or duplicate tab 2",
+                                                                     "native Lens capture 3",
+                                                                     "fresh capture token belongs to active tab 3",
+                                                                     "native screenshot decodes 3",
+                                                                     "native screenshot matches website crop aspect ratio 3",
+                                                                     "cancel native Lens selection 3",
+                                                                     "capture/cancel never opens a provider or duplicate tab 3",
+                                                                     "real native website uses mapped local HTTPS fixture",
+                                                                     "website capture layout horizontal",
+                                                                     "native website capture horizontal 0",
+                                                                     "repeated selection stays on its source horizontal 0",
+                                                                     "capture contains source website, excluding chrome horizontal 0",
+                                                                     "native source viewport matches frozen geometry horizontal 0",
+                                                                     "native website capture horizontal 1",
+                                                                     "repeated selection stays on its source horizontal 1",
+                                                                     "capture contains source website, excluding chrome horizontal 1",
+                                                                     "native source viewport matches frozen geometry horizontal 1",
+                                                                     "website capture cancellation horizontal",
+                                                                     "website capture layout vertical",
+                                                                     "native website capture vertical 0",
+                                                                     "repeated selection stays on its source vertical 0",
+                                                                     "capture contains source website, excluding chrome vertical 0",
+                                                                     "native source viewport matches frozen geometry vertical 0",
+                                                                     "native website capture vertical 1",
+                                                                     "repeated selection stays on its source vertical 1",
+                                                                     "capture contains source website, excluding chrome vertical 1",
+                                                                     "native source viewport matches frozen geometry vertical 1",
+                                                                     "website capture cancellation vertical",
+                                                                     "restore horizontal preference after capture tests",
+                                                                     "create Space",
+                                                                     "adaptive theme",
+                                                                     "render newtab",
+                                                                     "render settings",
+                                                                     "render history",
+                                                                     "render bookmarks",
+                                                                     "render downloads",
+                                                                     "render permissions",
+                                                                     "render extensions",
+                                                                     "render passwords",
+                                                                     "render about",
+                                                                     "command search"
+                                                                 ]
+                                                  },
+                                       "Restart":  {
+                                                       "passed":  true,
+                                                       "phase":  "restart",
+                                                       "checks":  [
+                                                                      "initial native state",
+                                                                      "restart uses normal isolated profile",
+                                                                      "favorite survived browser restart",
+                                                                      "image appearance survived browser restart",
+                                                                      "search preference survived browser restart",
+                                                                      "custom theme survived browser restart",
+                                                                      "layout and sidebar preferences survived browser restart",
+                                                                      "restart new tab",
+                                                                      "stored background loads after restart"
+                                                                  ]
+                                                   },
+                                       "ProfilePersisted":  true,
+                                       "Artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\ui-acceptance-05cb62df82d7463b884439512519b57f"
+                                   }
+                    },
+                    {
+                        "name":  "windows-consent-fill",
+                        "passed":  false,
+                        "timedOut":  false,
+                        "exitCode":  1,
+                        "executable":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-3e8917e371db4cd5bbe9eb5f7d08e675\\binaries\\Stride.exe",
+                        "sha256":  "92891AD86AD67DAC6864804F05B2ED00A9AA3E3DF4B07C6A6D1073EAD67DE007",
+                        "binaryUnchanged":  true,
+                        "report":  {
+                                       "artifacts":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\credential-acceptance-c27bb31ed6bd4c9f98bb2cc80fac5540",
+                                       "authenticationPromptTested":  false,
+                                       "checks":  {
+                                                      "focus_notice_contains_no_password":  true,
+                                                      "production_worker_saved_profile_credential":  true
+                                                  },
+                                       "errors":  [
+                                                      "The FIRST verification was approved; cancel it to test the denial path"
+                                                  ],
+                                       "passed":  false,
+                                       "scope":  "Interactive production vault worker and actual Windows verification (first denied, second approved), isolated-world HTTPS fill and submission capture, synthetic data only. Does not test the complete browser save/account-selection UI or arbitrary live login forms."
+                                   }
+                    }
+                ],
+    "evidence":  "C:\\Users\\Newsy\\Documents\\AirFlight-Wry-Test\\build-tools\\release-acceptance-3e8917e371db4cd5bbe9eb5f7d08e675"
+}

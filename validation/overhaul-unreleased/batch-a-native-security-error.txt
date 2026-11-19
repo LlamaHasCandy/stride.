@@ -1,0 +1,8 @@
+Native vault acceptance failed. Existing personal profiles were not opened or changed.
+At line:12 char:25
++ ... ort.passed){throw 'Native vault acceptance failed. Existing personal  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Native vault ac...ned or changed.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Native vault acceptance failed. Existing personal profiles were not opened or changed.
+ 
+

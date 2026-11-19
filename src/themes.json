@@ -1,0 +1,7 @@
+[
+  {"id":"midnight","name":"Stride Midnight","colors":{"background":"#101722","surface":"#172130","chrome":"#131d2b","sidebar":"#131d2b","text":"#e7eff9","muted":"#a4b4c8","border":"#2b394b","hover":"#26364a"}},
+  {"id":"frost","name":"Stride Frost","colors":{"background":"#f3f6fa","surface":"#ffffff","chrome":"#e4ebf3","sidebar":"#e9f0f7","text":"#172637","muted":"#45596c","border":"#c5d1df","hover":"#d5e1ed"}},
+  {"id":"ocean","name":"Stride Ocean","colors":{"background":"#081d24","surface":"#102c35","chrome":"#0c252d","sidebar":"#0b252d","text":"#e0f4f7","muted":"#9ec3cb","border":"#2b515a","hover":"#1b414b"}},
+  {"id":"orchid","name":"Stride Orchid","colors":{"background":"#1d1826","surface":"#282133","chrome":"#221c2d","sidebar":"#221c2d","text":"#f0eafa","muted":"#bfb0d0","border":"#4b3e5c","hover":"#3b2f49"}},
+  {"id":"graphite","name":"Stride Graphite","colors":{"background":"#17191c","surface":"#22252a","chrome":"#1d2024","sidebar":"#1d2024","text":"#f0f1f3","muted":"#b4bac4","border":"#3c424a","hover":"#32383f"}}
+]

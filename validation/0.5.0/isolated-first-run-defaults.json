@@ -1,0 +1,22 @@
+﻿{
+    "OnboardingComplete":  false,
+    "Theme":  "system",
+    "NewTab":  {
+                   "kind":  "default",
+                   "color":  "#101722",
+                   "gradient":  "midnight",
+                   "asset":  null,
+                   "position":  "center",
+                   "fit":  "cover",
+                   "dim":  0.0,
+                   "gradient_start":  "#102638",
+                   "gradient_end":  "#487483",
+                   "gradient_angle":  135,
+                   "search_style":  "pill",
+                   "search_width":  440,
+                   "show_favorites":  true,
+                   "show_search":  true,
+                   "favorite_style":  "comfortable"
+               },
+    "Layout":  "horizontal"
+}
