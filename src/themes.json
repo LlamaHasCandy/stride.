@@ -1,7 +1,114 @@
 [
-  {"id":"midnight","name":"Stride Midnight","colors":{"background":"#101722","surface":"#172130","chrome":"#131d2b","sidebar":"#131d2b","text":"#e7eff9","muted":"#a4b4c8","border":"#2b394b","hover":"#26364a"}},
-  {"id":"frost","name":"Stride Frost","colors":{"background":"#f3f6fa","surface":"#ffffff","chrome":"#e4ebf3","sidebar":"#e9f0f7","text":"#172637","muted":"#45596c","border":"#c5d1df","hover":"#d5e1ed"}},
-  {"id":"ocean","name":"Stride Ocean","colors":{"background":"#081d24","surface":"#102c35","chrome":"#0c252d","sidebar":"#0b252d","text":"#e0f4f7","muted":"#9ec3cb","border":"#2b515a","hover":"#1b414b"}},
-  {"id":"orchid","name":"Stride Orchid","colors":{"background":"#1d1826","surface":"#282133","chrome":"#221c2d","sidebar":"#221c2d","text":"#f0eafa","muted":"#bfb0d0","border":"#4b3e5c","hover":"#3b2f49"}},
-  {"id":"graphite","name":"Stride Graphite","colors":{"background":"#17191c","surface":"#22252a","chrome":"#1d2024","sidebar":"#1d2024","text":"#f0f1f3","muted":"#b4bac4","border":"#3c424a","hover":"#32383f"}}
+  {
+    "id": "midnight",
+    "name": "Stride Midnight",
+    "colors": {
+      "background": "#101722",
+      "surface": "#172130",
+      "chrome": "#131d2b",
+      "sidebar": "#131d2b",
+      "text": "#e7eff9",
+      "muted": "#a4b4c8",
+      "border": "#2b394b",
+      "hover": "#26364a"
+    }
+  },
+  {
+    "id": "frost",
+    "name": "Stride Frost",
+    "colors": {
+      "background": "#f3f6fa",
+      "surface": "#ffffff",
+      "chrome": "#e4ebf3",
+      "sidebar": "#e9f0f7",
+      "text": "#172637",
+      "muted": "#45596c",
+      "border": "#c5d1df",
+      "hover": "#d5e1ed"
+    }
+  },
+  {
+    "id": "ocean",
+    "name": "Stride Ocean",
+    "colors": {
+      "background": "#081d24",
+      "surface": "#102c35",
+      "chrome": "#0c252d",
+      "sidebar": "#0b252d",
+      "text": "#e0f4f7",
+      "muted": "#9ec3cb",
+      "border": "#2b515a",
+      "hover": "#1b414b"
+    }
+  },
+  {
+    "id": "orchid",
+    "name": "Stride Orchid",
+    "colors": {
+      "background": "#1d1826",
+      "surface": "#282133",
+      "chrome": "#221c2d",
+      "sidebar": "#221c2d",
+      "text": "#f0eafa",
+      "muted": "#bfb0d0",
+      "border": "#4b3e5c",
+      "hover": "#3b2f49"
+    }
+  },
+  {
+    "id": "graphite",
+    "name": "Stride Graphite",
+    "colors": {
+      "background": "#17191c",
+      "surface": "#22252a",
+      "chrome": "#1d2024",
+      "sidebar": "#1d2024",
+      "text": "#f0f1f3",
+      "muted": "#b4bac4",
+      "border": "#3c424a",
+      "hover": "#32383f"
+    }
+  },
+  {
+    "id": "ember",
+    "name": "Stride Ember",
+    "colors": {
+      "background": "#211417",
+      "surface": "#301e23",
+      "chrome": "#29191e",
+      "sidebar": "#29191e",
+      "text": "#fff0eb",
+      "muted": "#d6b8b0",
+      "border": "#664049",
+      "hover": "#472b32"
+    }
+  },
+  {
+    "id": "evergreen",
+    "name": "Stride Evergreen",
+    "colors": {
+      "background": "#0f201b",
+      "surface": "#1a3028",
+      "chrome": "#152820",
+      "sidebar": "#152820",
+      "text": "#e8f8ed",
+      "muted": "#accabb",
+      "border": "#355747",
+      "hover": "#294637"
+    }
+  },
+  {
+    "id": "lavender",
+    "name": "Stride Lavender",
+    "colors": {
+      "background": "#f8f4ff",
+      "surface": "#ffffff",
+      "chrome": "#ede6f6",
+      "sidebar": "#f0e9fa",
+      "text": "#29213d",
+      "muted": "#5c4d72",
+      "border": "#cdbddd",
+      "hover": "#e2d5f0"
+    }
+  }
 ]
